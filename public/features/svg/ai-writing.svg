@@ -1,0 +1,118 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes typing {
+      0%, 10% { width: 0; }
+      35% { width: 155px; }
+      50% { width: 155px; }
+      55% { width: 155px; }
+      75% { width: 180px; }
+      100% { width: 180px; }
+    }
+    @keyframes cursor-blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+    @keyframes suggestion-in {
+      0%, 35% { transform: translateY(8px); opacity: 0; }
+      50% { transform: translateY(0); opacity: 1; }
+      90% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(0); opacity: 0; }
+    }
+    @keyframes ai-pulse {
+      0%, 100% { r: 5; opacity: 0.3; }
+      50% { r: 7; opacity: 0.6; }
+    }
+    @keyframes ring-expand {
+      0% { r: 8; opacity: 0.6; }
+      100% { r: 18; opacity: 0; }
+    }
+    @keyframes progress-fill {
+      0% { width: 0; }
+      70% { width: 160px; }
+      100% { width: 200px; }
+    }
+    .typing-anim { animation: typing 6s infinite steps(30); }
+    .cursor-anim { animation: cursor-blink 0.8s infinite; }
+    .suggestion-anim { animation: suggestion-in 6s infinite ease-out; }
+    .ai-dot-anim { animation: ai-pulse 1.8s infinite ease-in-out; }
+    .ring-anim { animation: ring-expand 2s infinite ease-out; }
+    .progress-anim { animation: progress-fill 6s infinite ease-out; }
+  </style>
+
+  <!-- Background Card -->
+  <rect x="60" y="50" width="280" height="200" rx="12" fill="#F9F9F7" stroke="#E6E6E3" stroke-width="2"/>
+
+  <!-- AI Panel (Left Side) -->
+  <g transform="translate(75, 70)">
+    <!-- AI Icon -->
+    <circle cx="18" cy="18" r="18" fill="#1B1B18" fill-opacity="0.04"/>
+    <circle cx="18" cy="18" r="14" fill="#1B1B18"/>
+    <text x="18" y="22" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="bold" fill="#F9F9F7">AI</text>
+    
+    <!-- Pulse rings -->
+    <circle cx="18" cy="18" r="8" fill="none" stroke="#1B1B18" stroke-width="1" stroke-opacity="0.3" class="ring-anim"/>
+    <circle cx="18" cy="18" r="8" fill="none" stroke="#1B1B18" stroke-width="1" stroke-opacity="0.3" class="ring-anim" style="animation-delay: 0.6s"/>
+    
+    <!-- Thinking indicator -->
+    <g transform="translate(4, 50)">
+      <circle cx="6" cy="0" r="4" fill="#1B1B18" class="ai-dot-anim"/>
+      <circle cx="18" cy="0" r="4" fill="#1B1B18" class="ai-dot-anim" style="animation-delay: 0.15s"/>
+      <circle cx="30" cy="0" r="4" fill="#1B1B18" class="ai-dot-anim" style="animation-delay: 0.3s"/>
+    </g>
+  </g>
+
+  <!-- Main Writing Area -->
+  <g transform="translate(140, 80)">
+    <!-- Section Title -->
+    <rect x="0" y="0" width="70" height="7" rx="2" fill="#1B1B18" fill-opacity="0.5"/>
+    
+    <!-- Line 1: Being typed -->
+    <g>
+      <rect x="0" y="18" width="155" height="6" rx="2" fill="#1B1B18" fill-opacity="0.15"/>
+      <rect x="0" y="18" height="6" rx="2" fill="#1B1B18" fill-opacity="0.7" class="typing-anim"/>
+    </g>
+    <rect x="157" y="18" width="2" height="6" fill="#1B1B18" class="cursor-anim"/>
+    
+    <!-- Line 2 -->
+    <rect x="0" y="30" width="175" height="5" rx="1" fill="#1B1B18" fill-opacity="0.12"/>
+    
+    <!-- Line 3 -->
+    <rect x="0" y="40" width="140" height="5" rx="1" fill="#1B1B18" fill-opacity="0.12"/>
+  </g>
+
+  <!-- AI Suggestion Popup -->
+  <g class="suggestion-anim" transform="translate(130, 155)">
+    <rect x="0" y="0" width="160" height="55" rx="8" fill="#F2F0E9" stroke="#1B1B18" stroke-width="1" stroke-opacity="0.15"/>
+    
+    <!-- Label -->
+    <text x="10" y="16" font-family="sans-serif" font-size="9" fill="#1B1B18" fill-opacity="0.5">AI Suggestion</text>
+    
+    <!-- Suggested lines -->
+    <rect x="10" y="24" width="100" height="5" rx="1" fill="#22C55E" fill-opacity="0.35"/>
+    <rect x="10" y="33" width="85" height="5" rx="1" fill="#22C55E" fill-opacity="0.25"/>
+    <rect x="10" y="42" width="70" height="5" rx="1" fill="#22C55E" fill-opacity="0.18"/>
+    
+    <!-- Accept hint -->
+    <g transform="translate(120, 26)">
+      <rect x="0" y="0" width="28" height="14" rx="4" fill="#22C55E"/>
+      <text x="14" y="10" text-anchor="middle" font-family="sans-serif" font-size="8" font-weight="bold" fill="white">Tab</text>
+    </g>
+  </g>
+
+  <!-- Progress Bar -->
+  <g transform="translate(80, 230)">
+    <rect x="0" y="0" width="200" height="4" rx="2" fill="#E6E6E3"/>
+    <rect x="0" y="0" height="4" rx="2" fill="#22C55E" class="progress-anim"/>
+  </g>
+
+  <!-- Floating particles -->
+  <g opacity="0.35">
+    <circle cx="50" cy="100" r="2" fill="#1B1B18">
+      <animate attributeName="cy" values="100;92;100" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="355" cy="140" r="2.5" fill="#22C55E">
+      <animate attributeName="cy" values="140;148;140" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+</svg>

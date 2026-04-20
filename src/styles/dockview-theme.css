@@ -1,0 +1,300 @@
+/*
+ * Dockview theme: "magic-resume"
+ *
+ * Complete override of dockview v5 default styles.
+ * Uses !important to override dockview's built-in dockview.css.
+ */
+
+/* ═══════════════════════════════════════════════════════════════════════
+   CSS VARIABLES — override ALL dockview theme variables
+   ═══════════════════════════════════════════════════════════════════════ */
+.dockview-theme-resume-factory {
+  --dv-border-radius: 14px !important;
+  --dv-tabs-and-actions-container-background-color: hsl(
+    var(--background)
+  ) !important;
+  --dv-tabs-and-actions-container-height: 36px !important;
+  --dv-tabs-and-actions-container-font-size: 12px !important;
+  --dv-tab-divider-color: transparent !important;
+  --dv-tab-font-size: 12px !important;
+  --dv-tab-margin: 0 !important;
+  --dv-activegroup-visiblepanel-tab-background-color: hsl(
+    var(--background)
+  ) !important;
+  --dv-activegroup-visiblepanel-tab-color: hsl(var(--foreground)) !important;
+  --dv-activegroup-hiddenpanel-tab-background-color: hsl(
+    var(--muted) / 0.15
+  ) !important;
+  --dv-activegroup-hiddenpanel-tab-color: hsl(
+    var(--muted-foreground)
+  ) !important;
+  --dv-inactivegroup-visiblepanel-tab-background-color: hsl(
+    var(--background)
+  ) !important;
+  --dv-inactivegroup-visiblepanel-tab-color: hsl(
+    var(--muted-foreground)
+  ) !important;
+  --dv-inactivegroup-hiddenpanel-tab-background-color: hsl(
+    var(--muted) / 0.1
+  ) !important;
+  --dv-inactivegroup-hiddenpanel-tab-color: hsl(
+    var(--muted-foreground) / 0.6
+  ) !important;
+  --dv-group-view-background-color: hsl(var(--background)) !important;
+  --dv-paneview-active-outline-color: transparent !important;
+  --dv-separator-border: hsl(var(--border)) !important;
+  --dv-sash-color: transparent !important;
+  --dv-active-sash-color: hsl(var(--primary) / 0.35) !important;
+  --dv-active-sash-transition-duration: 0.1s !important;
+  --dv-active-sash-transition-delay: 0.5s !important;
+  --dv-drag-over-background-color: hsl(var(--primary) / 0.06) !important;
+  --dv-drag-over-border-color: hsl(var(--primary) / 0.25) !important;
+  --dv-floating-box-shadow:
+    0 20px 40px -12px rgb(0 0 0 / 0.1), 0 0 0 1px hsl(var(--border) / 0.5) !important;
+  --dv-icon-hover-background-color: hsl(var(--muted) / 0.5) !important;
+  --dv-tabs-container-scrollbar-color: hsl(
+    var(--muted-foreground) / 0.3
+  ) !important;
+}
+
+.dark .dockview-theme-resume-factory {
+  --dv-floating-box-shadow:
+    0 25px 50px -12px rgb(0 0 0 / 0.45), 0 0 0 1px hsl(var(--border) / 0.4) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   ROOT CONTAINER
+   ═══════════════════════════════════════════════════════════════════════ */
+.dockview-theme-resume-factory .dv-dockview {
+  background-color: hsl(var(--background)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   TAB BAR
+   ═══════════════════════════════════════════════════════════════════════ */
+.dockview-theme-resume-factory .dv-tabs-and-actions-container {
+  background-color: hsl(var(--background)) !important;
+  color: hsl(var(--foreground)) !important;
+  border-bottom: 1px solid hsl(var(--border) / 0.6) !important;
+  height: 36px !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   GROUP VIEW & CONTENT
+   ═══════════════════════════════════════════════════════════════════════ */
+.dockview-theme-resume-factory .dv-groupview {
+  background-color: hsl(var(--background)) !important;
+  color: hsl(var(--foreground)) !important;
+  overflow: hidden;
+}
+
+.dockview-theme-resume-factory .dv-content-container {
+  background-color: hsl(var(--background)) !important;
+  height: 100%;
+  overflow: hidden;
+}
+
+.dockview-theme-resume-factory .dv-void-container,
+.dockview-theme-resume-factory .dv-void-container.dv-draggable,
+.dockview-theme-resume-factory .dv-tabs-and-actions-container .dv-void-container,
+.dockview-theme-resume-factory
+  .dv-tabs-and-actions-container
+  .dv-void-container.dv-draggable {
+  background-color: transparent !important;
+  background: transparent !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   TABS
+   ═══════════════════════════════════════════════════════════════════════ */
+.dockview-theme-resume-factory .dv-tab {
+  padding: 0 2px;
+  font-size: 12px;
+  transition: all 150ms cubic-bezier(0.25, 1, 0.5, 1);
+  gap: 2px;
+  background-color: transparent !important;
+  color: hsl(var(--muted-foreground)) !important;
+  border-radius: 8px 8px 0 0;
+}
+
+.dockview-theme-resume-factory .dv-tab.dv-active-tab {
+  background-color: hsl(var(--background)) !important;
+  color: hsl(var(--foreground)) !important;
+  box-shadow: inset 0 2px 0 hsl(var(--primary) / 0.3);
+}
+
+.dockview-theme-resume-factory .dv-tab:hover {
+  background-color: hsl(var(--accent)) !important;
+}
+
+/* High-specificity overrides matching dockview's internal selectors */
+.dockview-theme-resume-factory
+  .dv-groupview.dv-active-group
+  > .dv-tabs-and-actions-container
+  .dv-tabs-container
+  > .dv-tab.dv-active-tab {
+  background-color: hsl(var(--background)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.dockview-theme-resume-factory
+  .dv-groupview.dv-active-group
+  > .dv-tabs-and-actions-container
+  .dv-tabs-container
+  > .dv-tab.dv-inactive-tab {
+  background-color: hsl(var(--muted) / 0.15) !important;
+  color: hsl(var(--muted-foreground)) !important;
+}
+
+.dockview-theme-resume-factory
+  .dv-groupview.dv-inactive-group
+  > .dv-tabs-and-actions-container
+  .dv-tabs-container
+  > .dv-tab.dv-active-tab {
+  background-color: hsl(var(--background)) !important;
+  color: hsl(var(--muted-foreground)) !important;
+}
+
+.dockview-theme-resume-factory
+  .dv-groupview.dv-inactive-group
+  > .dv-tabs-and-actions-container
+  .dv-tabs-container
+  > .dv-tab.dv-inactive-tab {
+  background-color: hsl(var(--muted) / 0.1) !important;
+  color: hsl(var(--muted-foreground) / 0.6) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   ACTION BUTTONS & ICONS
+   ═══════════════════════════════════════════════════════════════════════ */
+.dockview-theme-resume-factory .dv-right-actions-container,
+.dockview-theme-resume-factory .dv-left-actions-container {
+  background-color: transparent !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.dockview-theme-resume-factory .dv-svg {
+  fill: hsl(var(--muted-foreground)) !important;
+  stroke: hsl(var(--muted-foreground)) !important;
+}
+
+.dockview-theme-resume-factory .dv-tab.dv-active-tab .dv-svg {
+  fill: hsl(var(--foreground)) !important;
+  stroke: hsl(var(--foreground)) !important;
+}
+
+.dockview-theme-resume-factory .dv-default-tab-action {
+  color: hsl(var(--muted-foreground)) !important;
+}
+
+.dockview-theme-resume-factory .dv-default-tab-action:hover {
+  background-color: hsl(var(--accent)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   FLOATING GROUP — rounded glassmorphic card
+   ═══════════════════════════════════════════════════════════════════════ */
+.dockview-theme-resume-factory .dv-resize-container {
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  backdrop-filter: blur(16px) saturate(1.2) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(1.2) !important;
+  border: 1px solid hsl(var(--border) / 0.4) !important;
+  box-shadow:
+    0 20px 40px -12px rgb(0 0 0 / 0.1),
+    0 0 0 1px hsl(var(--border) / 0.5) !important;
+}
+
+.dark .dockview-theme-resume-factory .dv-resize-container {
+  border: 1px solid hsl(var(--border) / 0.3) !important;
+  box-shadow:
+    0 25px 50px -12px rgb(0 0 0 / 0.45),
+    0 0 0 1px hsl(var(--border) / 0.4) !important;
+}
+
+.dockview-theme-resume-factory .dv-resize-container .dv-groupview {
+  border-radius: 14px !important;
+  overflow: hidden !important;
+}
+
+.dockview-theme-resume-factory
+  .dv-resize-container
+  .dv-tabs-and-actions-container {
+  background-color: hsl(var(--background) / 0.95) !important;
+  border-bottom: 1px solid hsl(var(--border) / 0.3) !important;
+  border-radius: 14px 14px 0 0 !important;
+}
+
+.dockview-theme-resume-factory .dv-resize-container .dv-content-container {
+  border-radius: 0 0 14px 14px !important;
+  overflow: hidden !important;
+}
+
+/* Alternate DOM path via overlay-render-container */
+.dockview-theme-resume-factory .dv-overlay-render-container .dv-resize-container {
+  border-radius: 14px !important;
+  overflow: hidden !important;
+  backdrop-filter: blur(16px) saturate(1.2) !important;
+  -webkit-backdrop-filter: blur(16px) saturate(1.2) !important;
+  border: 1px solid hsl(var(--border) / 0.4) !important;
+}
+
+.dockview-theme-resume-factory .dv-overlay-render-container .dv-groupview {
+  border-radius: 14px !important;
+  overflow: hidden !important;
+}
+
+.dockview-theme-resume-factory
+  .dv-overlay-render-container
+  .dv-tabs-and-actions-container {
+  background-color: hsl(var(--background) / 0.95) !important;
+  border-bottom: 1px solid hsl(var(--border) / 0.3) !important;
+  border-radius: 14px 14px 0 0 !important;
+}
+
+.dockview-theme-resume-factory
+  .dv-overlay-render-container
+  .dv-content-container {
+  border-radius: 0 0 14px 14px !important;
+  overflow: hidden !important;
+}
+
+/* ═══════════════════════════════════════════════════════════════════════
+   MISC
+   ═══════════════════════════════════════════════════════════════════════ */
+.dockview-theme-resume-factory .dv-watermark {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  background-color: hsl(var(--background)) !important;
+}
+
+.dv-dragged {
+  visibility: hidden !important;
+  font-size: 0 !important;
+}
+
+.dockview-theme-resume-factory
+  .dv-split-view-container
+  .dv-view:not(:first-child)::before {
+  background-color: hsl(var(--border)) !important;
+}
+
+.dockview-theme-resume-factory .dv-sash {
+  background-color: transparent !important;
+}
+
+.dockview-theme-resume-factory .dv-sash:not(.disabled):hover,
+.dockview-theme-resume-factory .dv-sash:not(.disabled):active {
+  background-color: hsl(var(--primary) / 0.35) !important;
+  transition-delay: 0.5s !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dockview-theme-resume-factory * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}

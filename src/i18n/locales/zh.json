@@ -1,0 +1,1543 @@
+{
+  "common": {
+    "title": "简历工厂",
+    "subtitle": "AI 驱动简历编辑器",
+    "description": "简历工厂是一款专业的AI驱动简历制作工具，免费且隐私优先。无需注册登录，数据完全存储在本地，支持多种格式导出，让您的简历脱颖而出。",
+    "dashboard": "仪表盘",
+    "edit": "编辑",
+    "delete": "删除",
+    "newResume": "新建简历",
+    "copy": "复制",
+    "cancel": "取消",
+    "confirm": "确认",
+    "deleteSuccess": "删除成功",
+    "deleteModuleConfirm": "确定要删除此模块吗？此操作无法撤销。",
+    "configured": "已配置",
+    "notConfigured": "未配置"
+  },
+  "home": {
+    "header": {
+      "title": "简历工厂",
+      "startButton": "开始使用",
+      "features": "功能特点",
+      "pricing": "定价",
+      "about": "关于我们",
+      "login": "登录",
+      "register": "注册",
+      "dashboard": "控制台"
+    },
+    "hero": {
+      "badge": "免费简历制作",
+      "titlePrefix": "让简历制作变得",
+      "wordConnector": "而",
+      "titleSuffix": "",
+      "wordPairs": [
+        ["简单", "智能"],
+        ["高效", "优雅"],
+        ["快速", "专业"],
+        ["轻松", "精致"]
+      ],
+      "subtitle": "简历工厂利用 AI 技术，帮助您快速创建专业的简历。无需注册，免费使用，数据安全存储。",
+      "cta": "立即开始",
+      "secondary": "浏览模板",
+      "todayVisits": "今日访问",
+      "totalVisits": "累计",
+      "fold": {
+        "stamp": "认证档案<br />部门 A",
+        "footerLeft": "内部使用",
+        "backText": "上海 &middot; 北京 &middot; 深圳 &middot; 杭州",
+        "titleLine1": "职业",
+        "titleLine2": "履历",
+        "titleLine3": "方案",
+        "subtitle": "The Career Script",
+        "producerLabel": "出品方",
+        "workshopName": "简历工厂",
+        "statusLabel": "稿件状态",
+        "statusValue": "定稿",
+        "mobileTitle": "职业履历方案"
+      }
+    },
+    "features": {
+      "title": "为什么选择简历工厂？",
+      "subtitle": "我们提供一站式简历解决方案，让您的求职之路更加顺畅",
+      "ai": {
+        "badge": "AI 驱动",
+        "title": "智能识别，专业建议",
+        "description": "内置智能语法检查，自动识别不恰当的表达，提供专业的修改建议，让您的简历更加出色。",
+        "item1": "智能润色",
+        "item1_description": "AI 自动优化文案表达，让简历更专业",
+        "item2": "语法检查",
+        "item2_description": "自动检测并修正语法和拼写错误",
+        "item3": "智能优化",
+        "item3_description": "一键润色，让您的简历脱颖而出"
+      },
+      "storage": {
+        "badge": "隐私安全",
+        "title": "数据安全，隐私优先",
+        "description": "所有简历数据完全存储在您的本地设备中，无需担心隐私泄露。支持数据导出备份，确保您的简历数据随时可用。",
+        "item1": "本地文件存储",
+        "item1_description": "简历数据安全存储在您的电脑硬盘中",
+        "item2": "多种导出格式",
+        "item2_description": "支持PDF和JSON格式导出",
+        "item3": "数据导出备份",
+        "item3_description": "导出数据作为备份，永不丢失您的心血"
+      },
+      "preview": {
+        "badge": "实时预览",
+        "title": "所见即所得",
+        "description": "边编辑边预览，实时查看简历效果。支持多种专业模板一键切换，确保您的简历在任何设备上都完美呈现。",
+        "item1": "实时预览编辑效果",
+        "item1_description": "输入时即时看到修改效果",
+        "item2": "多种导出格式支持",
+        "item2_description": "导出像素级精准的PDF格式",
+        "item3": "专业模板切换",
+        "item3_description": "即时预览不同布局的简历效果"
+      },
+      "templates": {
+        "badge": "简历模板",
+        "title": "专业模板，一键套用",
+        "description": "精选多种行业模板，涵盖互联网、金融、设计等领域，一键切换风格，快速打造个性化简历。",
+        "item1": "多行业覆盖",
+        "item1_description": "涵盖互联网、金融、设计等多个行业模板",
+        "item2": "一键切换",
+        "item2_description": "无需重新排版，一键切换模板风格",
+        "item3": "持续更新",
+        "item3_description": "定期新增模板，紧跟求职趋势"
+      },
+      "sync": {
+        "badge": "跨设备同步",
+        "title": "无缝多设备体验",
+        "description": "通过安全的云备份系统，在所有设备间同步您的简历数据。再也不用担心丢失您的工作成果。",
+        "item1": "自动同步",
+        "item1_description": "您的修改会自动同步到云端",
+        "item2": "版本历史",
+        "item2_description": "追踪修改记录，随时恢复历史版本",
+        "item3": "离线访问",
+        "item3_description": "即使没有网络也能访问您的简历"
+      },
+      "analytics": {
+        "badge": "智能分析",
+        "title": "数据驱动的求职体验",
+        "description": "通过访问分析、设备管理和分享洞察，追踪简历表现，优化您的求职策略。",
+        "item1": "访问追踪",
+        "item1_description": "了解您的简历被查看的次数和时间",
+        "item2": "设备管理",
+        "item2_description": "通过设备绑定和密码保护保障账户安全",
+        "item3": "分享链接分析",
+        "item3_description": "追踪分享链接的点击率和互动情况"
+      },
+      "security": {
+        "badge": "企业级安全",
+        "title": "银行级数据保护",
+        "description": "您的数据受到行业领先的加密和安全措施保护。设备绑定和二级密码为您提供额外的安全层。",
+        "item1": "设备绑定",
+        "item1_description": "将账户绑定到可信设备，增强安全性",
+        "item2": "二级密码",
+        "item2_description": "通过二级密码为账户增加额外保护层",
+        "item3": "本地加密",
+        "item3_description": "所有数据在本地存储前都会进行加密"
+      }
+    },
+    "news": {
+      "label": "新闻",
+      "content": " 全新的 AI 简历优化功能已上线"
+    },
+    "cta": {
+      "title": "开启你的新职业篇章",
+      "description": "立即使用简历工厂，创建一份令人印象深刻的简历",
+      "button": "免费开始使用"
+    },
+    "footer": {
+      "copyright": " 2025 简历工厂. 保留所有权利."
+    },
+    "changelog": "更新日志",
+    "faq": {
+      "title": "常见问题",
+      "items": [
+        {
+          "question": "使用简历工厂需要付费吗？",
+          "answer": "简历工厂目前是免费的，满足基础简历制作需求，开源版本的功能不会变更。"
+        },
+        {
+          "question": "我的简历数据安全吗？",
+          "answer": "是的，非常安全。简历工厂采用本地存储方式，您的所有数据都保存在您自己的设备上，不存在云存储，完全保护您的隐私。"
+        },
+        {
+          "question": "支持哪些简历格式导出？",
+          "answer": "目前支持导出PDF格式，确保您的简历在任何设备上都能保持一致的排版效果。未来我们还将支持更多导出格式。"
+        },
+        {
+          "question": "多设备如何同步",
+          "answer": "我们提供了导出JSON配置，您可以将简历的配置以JSON格式保存，随时随地，任何设备上都可以打开查看。"
+        },
+        {
+          "question": "自定义程度如何？",
+          "answer": "我们提供丰富的自定义操作，包括颜色、布局等，让您能够根据个人喜好和行业特点调整简历风格。"
+        },
+        {
+          "question": "需要注册账号吗？",
+          "answer": "不需要注册。您可以立即开始使用简历工厂，所有数据都存储在您的本地设备上。"
+        },
+        {
+          "question": "有哪些AI功能？",
+          "answer": "我们提供AI智能润色、语法检查、JD匹配、简历体检、求职信生成、Bullet优化等功能。支持多种AI服务商，包括OpenAI、Claude、Gemini等。"
+        },
+        {
+          "question": "有多少模板可用？",
+          "answer": "我们提供多种专业模板，包括Modern、Elegant、Cambridge、Timeline、Sidebar Pro和Editorial风格。更多模板会定期添加。"
+        },
+        {
+          "question": "可以追踪谁查看了我的简历吗？",
+          "answer": "是的，我们的访问追踪功能会记录您的简历被查看的时间，包括访问次数和时间戳。您可以在仪表盘中查看详细的分析数据。"
+        }
+      ]
+    }
+  },
+  "dashboard": {
+    "sidebar": {
+      "appName": "简历工厂",
+      "resumes": "我的简历",
+      "settings": "通用设置",
+      "templates": "简历模板",
+      "ai": "AI服务商",
+      "analytics": "数据洞察",
+      "collapse": "收起侧边栏",
+      "expand": "展开侧边栏"
+    },
+    "resumes": {
+      "created": "创建于",
+      "synced": "已备份文件夹",
+      "view": "去查看",
+      "myResume": "我的简历",
+      "heroTitle": "欢迎回来，继续完善你的简历资产",
+      "heroDescription": "在这里统一管理简历、切换模板、配置 AI 服务，并通过数据洞察持续优化你的求职材料。",
+      "backupStatus": "备份状态：{status}",
+      "create": "新建简历",
+      "goTemplates": "前往模板",
+      "goInsights": "前往洞察",
+      "newResume": "新建简历",
+      "newResumeDescription": "创建一个新简历以开始。",
+      "import": "导入简历",
+      "untitled": "未命名简历",
+      "importSuccess": "配置导入成功",
+      "importError": "配置导入失败，请检查文件格式",
+      "importDialog": {
+        "title": "导入简历",
+        "jsonTitle": "导入 JSON",
+        "jsonDescription": "导入已导出的简历配置文件（.json）",
+        "pdfTitle": "导入 PDF",
+        "pdfDescription": "使用 Gemini 自动识别生成简历结构",
+        "importing": "正在导入，请稍候...",
+        "geminiConfigRequired": "请先在 AI 服务商设置页配置 Gemini API Key 和模型 ID",
+        "pdfSuccess": "PDF 导入成功",
+        "pdfError": "PDF 导入失败，请检查 PDF 内容或 Gemini 配置"
+      },
+      "notice": {
+        "title": "注意",
+        "description": "建议在设置里中配置简历备份文件夹，防止您的数据可能会在浏览器清除缓存后丢失",
+        "goToSettings": "前往设置"
+      },
+      "deleteConfirmTitle": "确认删除简历？",
+      "deleteConfirmDescription": "此操作无法撤销。这将永久删除此简历，并从设备中移除数据。",
+      "createDialog": {
+        "title": "新建简历",
+        "description": "从空白模板开始创建新简历",
+        "tabs": {
+          "fromTemplate": "从模板创建",
+          "uploadFile": "上传文件"
+        },
+        "namePlaceholder": "姓名",
+        "switchTemplate": "切换模板",
+        "cancel": "取消",
+        "create": "创建",
+        "blankTitle": "空白简历",
+        "startFromBlank": "从空白开始",
+        "startFromTemplate": "从模板开始",
+        "blankCardDescription": "从内置默认模板创建，空白开始",
+        "blankThumbnailDescription": "一张白纸，不受任何预设干扰，自由发挥您的创意，打造完全属于您个人风格的代码级简历",
+        "createNow": "立即创建",
+        "backToGrid": "返回模板列表",
+        "blankPreviewDescription": "选择这张白纸，一切从零开始。不受任何预设干扰，打造完全属于您个人风格的代码级可控精美简历。",
+        "useThisTemplate": "就用这个模板开始",
+        "sample": {
+          "company": "Google",
+          "position": "高级软件工程师",
+          "present": "至今",
+          "workDescription": "主导前端团队，页面性能提升 40%。"
+        }
+      }
+    },
+    "settings": {
+      "title": "设置",
+      "subtitle": "管理您的应用偏好和数据",
+      "heroDescription": "管理导航模式、主题、同步目录与快捷键，让你的工作台保持一致、稳定和高效。",
+      "toggleNavigationMode": "切换导航模式",
+      "controlCenter": "控制中心",
+      "navMode": {
+        "title": "导航模式",
+        "description": "选择应用的导航显示方式。",
+        "sidebar": "侧边栏",
+        "sidebarDesc": "左侧固定侧边栏导航",
+        "dock": "Dock 栏",
+        "dockDesc": "底部浮动 Dock 栏导航",
+        "light": "浅色",
+        "dark": "深色",
+        "system": "跟随系统",
+        "themeLabel": "外观主题",
+        "themeDesc": "选择适合您的界面主题"
+      },
+      "syncDirectory": {
+        "title": "同步目录",
+        "description": "选择一个文件夹来同步和备份您的简历。",
+        "currentSyncFolder": "当前同步文件夹",
+        "noFolderConfigured": "尚未配置同步文件夹",
+        "changeFolder": "更改文件夹",
+        "selectFolder": "选择文件夹"
+      },
+      "sync": {
+        "title": "同步目录",
+        "description": "选择一个文件夹来同步和备份您的简历。",
+        "select": "选择文件夹",
+        "connected": "已连接",
+        "disconnected": "已断开连接",
+        "browserNotSupported": "您的浏览器不支持目录选择，请使用现代浏览器。",
+        "removeFolder": "移除同步文件夹"
+      },
+      "storage": {
+        "title": "存储统计",
+        "description": "查看简历存储情况，管理备份数据。",
+        "resumeCount": "简历数量",
+        "spaceUsed": "占用空间",
+        "hint": "数据存储在浏览器本地，建议定期备份",
+        "backup": "备份数据",
+        "backupSuccess": "数据备份成功",
+        "clear": "清除所有数据",
+        "clearConfirm": "确定要清除所有简历数据吗？此操作不可撤销。",
+        "clearSuccess": "数据已清除",
+        "noData": "暂无可备份的数据"
+      },
+      "data": {
+        "title": "数据管理",
+        "description": "导出、导入或清除您的简历数据。",
+        "export": "导出数据",
+        "import": "导入数据",
+        "clear": "清除所有数据",
+        "exportSuccess": "数据导出成功",
+        "importSuccess": "数据导入成功",
+        "importError": "数据导入失败，请检查文件格式",
+        "noData": "暂无可导出的数据",
+        "clearConfirm": "确定要清除所有简历数据吗？此操作不可撤销。",
+        "clearSuccess": "数据已清除"
+      },
+      "shortcuts": {
+        "title": "快捷键",
+        "description": "常用的键盘快捷方式。点击按键可重新录制。",
+        "save": "保存简历",
+        "undo": "撤销操作",
+        "preview": "聚焦预览",
+        "exportPdf": "导出 PDF",
+        "aiPolish": "AI 润色",
+        "aiCopilot": "AI Copilot",
+        "grammarCheck": "语法检查",
+        "versionHistory": "版本历史",
+        "aiSnapshot": "AI 智能快照",
+        "shareResume": "分享简历",
+        "goDashboard": "返回仪表盘",
+        "toggleSidePanel": "切换侧边栏",
+        "toggleEditPanel": "切换编辑面板",
+        "togglePreviewPanel": "切换预览面板",
+        "hint": "点击按键即可重新录制，按 Esc 取消",
+        "resetAll": "重置全部",
+        "resetSuccess": "快捷键已重置为默认",
+        "saveSuccess": "简历已保存",
+        "previewFocus": "已聚焦预览区",
+        "exportSuccess": "PDF 导出成功",
+        "exportError": "PDF 导出失败"
+      },
+      "about": {
+        "title": "关于",
+        "description": "应用版本与许可信息。",
+        "version": "版本",
+        "license": "许可证",
+        "author": "作者"
+      },
+      "device": {
+        "title": "设备与安全",
+        "description": "管理设备标识和二级密码，保护简历数据安全",
+        "uuid": "设备 UUID",
+        "uuidCopied": "已复制到剪贴板",
+        "bindToDevice": "绑定设备到服务端",
+        "binding": "绑定中...",
+        "bindSuccess": "设备绑定成功",
+        "bindFailed": "绑定失败",
+        "setPassword": "设置二级密码",
+        "verifyPassword": "验证密码",
+        "changePassword": "更改密码",
+        "currentPassword": "当前密码",
+        "newPassword": "新密码",
+        "confirmPassword": "确认密码",
+        "passwordPlaceholder": "6-32位，包含字母和数字",
+        "settingPassword": "设置中...",
+        "verifying": "验证中...",
+        "passwordSetSuccess": "密码设置成功",
+        "passwordSetFailed": "密码设置失败",
+        "verifySuccess": "验证成功",
+        "verifyFailed": "密码错误",
+        "passwordMismatch": "两次密码不一致",
+        "protected": "已保护",
+        "bound": "已绑定"
+      },
+      "visitLog": {
+        "title": "访问统计",
+        "description": "查看您的简历访问记录和统计数据",
+        "totalVisits": "总访问次数",
+        "todayVisits": "今日访问",
+        "unsyncedCount": "待同步",
+        "syncNow": "立即同步",
+        "syncing": "同步中...",
+        "syncSuccess": "同步成功",
+        "syncFailed": "同步失败",
+        "recentVisits": "最近访问",
+        "noVisits": "暂无访问记录"
+      },
+      "ai": {
+        "title": "AI 配置",
+        "subtitle": "Provider Matrix",
+        "heroDescription": "统一管理 AI 服务商、模型参数与调用入口，为编辑器中的智能功能提供稳定配置。",
+        "providerCount": "服务商数量",
+        "currentProvider": "当前模型",
+        "configuredCount": "已配置",
+        "currentStatus": "当前状态",
+        "currentProviderButton": "当前服务商",
+        "generalSettings": "通用设置",
+        "heroBadgeFallback": "AI 配置",
+        "currentModel": "当前使用的模型",
+        "selectModel": "选择模型",
+        "getApiKey": "获取 API Key",
+        "doubao": {
+          "title": "豆包",
+          "description": "在火山引擎获取 API 密钥",
+          "apiKey": "API Key",
+          "modelId": "模型 ID"
+        },
+        "deepseek": {
+          "title": "DeepSeek",
+          "description": "在 DeepSeek 开放平台获取 API 密钥",
+          "apiKey": "API Key"
+        },
+        "openai": {
+          "title": "OpenAI",
+          "description": "在 OpenAI 或兼容 OpenAI 格式的开放平台获取 API 密钥",
+          "apiKey": "API Key",
+          "modelId": "模型 ID",
+          "apiEndpoint": "API 端点，如：https://openai.example.org/v1"
+        },
+        "gemini": {
+          "title": "Gemini",
+          "description": "支持润色、语法检查和 PDF 图片识别导入。推荐模型 ID：gemini-flash-latest",
+          "apiKey": "Gemini API Key",
+          "modelId": "Gemini 模型 ID"
+        },
+        "claude": {
+          "title": "Claude",
+          "description": "Anthropic出品，企业级合规能力最强，128K超长上下文，法律金融文档处理首选",
+          "apiKey": "Claude API Key",
+          "modelId": "Claude 模型 ID (默认: claude-sonnet-4-20250514)"
+        },
+        "qwen": {
+          "title": "通义千问",
+          "description": "阿里云出品，支持48种语言，中文场景表现优异，全球覆盖均衡",
+          "apiKey": "通义千问 API Key",
+          "modelId": "模型 ID (默认: qwen-turbo)"
+        },
+        "ernie": {
+          "title": "文心一言",
+          "description": "百度出品，价格最低，中文理解能力强，适合大规模内容生成场景",
+          "apiKey": "文心一言 API Key",
+          "modelId": "模型 ID (默认: ernie-4.0-8k)"
+        },
+        "mistral": {
+          "title": "Mistral AI",
+          "description": "欧洲AI领军企业，开源模型，高性能推理，支持多语言",
+          "apiKey": "Mistral API Key",
+          "modelId": "模型 ID (默认: mistral-large-latest)"
+        },
+        "moonshot": {
+          "title": "Moonshot (Kimi)",
+          "description": "月之暗面出品，长文本理解能力优秀，支持 200K 上下文，中文场景表现突出",
+          "apiKey": "Moonshot API Key",
+          "modelId": "模型 ID (默认: moonshot-v1-8k)"
+        },
+        "zhipu": {
+          "title": "智谱 AI (GLM)",
+          "description": "清华系大模型，GLM-4-Flash 免费可用，代码与长文本能力强，有免费额度",
+          "apiKey": "智谱 API Key",
+          "modelId": "模型 ID (默认: glm-4-flash)"
+        },
+        "groq": {
+          "title": "Groq",
+          "description": "专用 LPU 推理芯片，业界最快推理速度，OpenAI 兼容，免费额度充裕",
+          "apiKey": "Groq API Key",
+          "modelId": "模型 ID (默认: llama-3.3-70b-versatile)"
+        },
+        "xai": {
+          "title": "xAI (Grok)",
+          "description": "马斯克旗下，Grok 模型，实时联网能力强，OpenAI 兼容 API",
+          "apiKey": "xAI API Key",
+          "modelId": "模型 ID (默认: grok-2-latest)"
+        },
+        "siliconflow": {
+          "title": "硅基流动",
+          "description": "国内主流推理平台，聚合 DeepSeek / Qwen / GLM 等多种模型，价格低廉",
+          "apiKey": "SiliconFlow API Key",
+          "modelId": "模型 ID (默认: deepseek-ai/DeepSeek-V3)"
+        },
+        "hunyuan": {
+          "title": "腾讯混元",
+          "description": "腾讯出品，混元大模型，中文场景优化，企业级稳定性，支持 OpenAI 兼容调用",
+          "apiKey": "混元 API Key",
+          "modelId": "模型 ID (默认: hunyuan-turbos-latest)"
+        }
+      }
+    },
+    "templates": {
+      "title": "模板",
+      "useTemplate": "使用此模板",
+      "useTemplateSuccess": "简历创建成功",
+      "preview": "预览",
+      "switchTemplate": "切换模板",
+      "heroEyebrow": "模板工作台",
+      "heroDescription": "浏览内置简历模板、预览版式风格，并从最适合你的布局快速创建新的简历。",
+      "backToResumes": "返回简历",
+      "allTemplates": "全部模板",
+      "libraryBadge": "模板库",
+      "visible": "当前显示",
+      "category": "当前分类",
+      "colors": "配色预设",
+      "library": "模板总数",
+      "categoryAll": "全部",
+      "categorySingle": "单栏",
+      "categoryDouble": "双栏",
+      "categoryCreative": "创意",
+      "browseByLayout": "按布局浏览模板",
+      "themeColor": "主题颜色",
+      "pickColorHint": "点击选择颜色",
+      "classic": {
+        "name": "经典模板",
+        "description": "传统简约的简历布局，适合大多数求职场景"
+      },
+      "modern": {
+        "name": "两栏布局",
+        "description": "经典两栏，突出个人特色"
+      },
+      "leftRight": {
+        "name": "模块标题背景色",
+        "description": "模块标题背景鲜明，突出美观特色"
+      },
+      "timeline": {
+        "name": "时间轴布局",
+        "description": "时间轴风格，突出经历的时间顺序"
+      },
+      "minimalist": {
+        "name": "极简模板",
+        "description": "大面积留白，干净纯粹的排版风格"
+      },
+      "elegant": {
+        "name": "优雅模板",
+        "description": "居中标题单列设计，具有高级感的分隔线"
+      },
+      "creative": {
+        "name": "创意模板",
+        "description": "视觉错落设计，灵动活泼展现个性"
+      },
+      "editorial": {
+        "name": "画报风模板",
+        "description": "大号精美衬线体与窄体无衬线的完美结合，极具奢华感"
+      },
+      "cambridge": {
+        "name": "剑桥模板",
+        "description": "顶部横幅设计，优雅学院风，适合高端职位申请"
+      },
+      "infographic": {
+        "name": "信息图模板",
+        "description": "现代信息图风格，图标色块设计，视觉冲击力强"
+      },
+      "sidebar-pro": {
+        "name": "侧边栏模板",
+        "description": "专业侧边栏设计，左侧固定信息区，右侧内容区"
+      }
+    },
+    "analytics": {
+      "title": "数据洞察",
+      "subtitle": "Analytics Hub",
+      "heroDescription": "从分享、AI 使用到编辑活跃度，一览你的简历生态与关键变化。",
+      "backToResumes": "返回简历",
+      "aiProviders": "AI 服务商",
+      "overview": "洞察总览",
+      "generalSettings": "通用设置",
+      "shareData": "分享数据",
+      "aiUsage": "AI 使用",
+      "editingActivity": "编辑活跃",
+      "analysisView": "分析视图"
+    }
+  },
+  "editorHeader": {
+    "moreActions": "更多操作",
+    "file": "文件",
+    "importJson": "导入 JSON",
+    "exportJson": "导出 JSON",
+    "versionCompare": "版本对比",
+    "copyResume": "复制简历",
+    "switchTemplate": "切换模板",
+    "aiTools": "AI 工具",
+    "resumeDiagnose": "简历体检",
+    "coverLetter": "AI 求职信",
+    "bulletEnhance": "Bullet 增强",
+    "switchToLight": "切换浅色",
+    "switchToDark": "切换深色",
+    "copyDialogTitle": "复制当前简历？",
+    "copyDialogDescription": "将基于当前内容创建一份新的副本，并自动跳转到新简历继续编辑。",
+    "copyDialogConfirm": "确认复制",
+    "share": "分享",
+    "dataFormat": "数据格式",
+    "resumeManagement": "简历管理",
+    "timeline": "版本时间线",
+    "backup": "备份",
+    "aiAssistant": "AI 助手",
+    "aiToolset": "AI 工具集",
+    "diagnoseDesc": "整体诊断 · 识别薄弱处",
+    "coverLetterGenerate": "生成求职信",
+    "coverLetterDesc": "基于简历 · 定向生成",
+    "bulletEnhanceDesc": "强化要点 · 量化成就",
+    "layout": "布局",
+    "layoutManagement": "面板布局管理",
+    "panelState": "面板状态",
+    "presetLayout": "预设布局",
+    "resetLayout": "恢复默认布局",
+    "editorPreview": "编辑 + 预览",
+    "previewOnly": "仅预览",
+    "docked": "停靠",
+    "floating": "浮动",
+    "hidden": "已隐藏",
+    "settingsPanel": "设置",
+    "editorPanel": "编辑",
+    "previewPanel": "预览",
+    "panelHiddenHint": "面板已隐藏 · 点击布局按钮可恢复"
+  },
+  "pdfExport": {
+    "button": {
+      "export": "导出",
+      "exportPdf": "PDF",
+      "exportDocx": "Word (.doc)",
+      "exportPng": "PNG 图片",
+      "exportHtml": "HTML",
+      "exportJson": "JSON配置",
+      "exportMarkdown": "Markdown",
+      "exporting": "导出中...",
+      "exportingJson": "导出中...",
+      "exportingMarkdown": "导出中...",
+      "exportingDocx": "导出 Word 中...",
+      "exportingPng": "导出 PNG 中...",
+      "exportingHtml": "导出 HTML 中...",
+      "print": "PDF(备份)"
+    },
+    "toast": {
+      "success": "PDF导出成功",
+      "error": "PDF导出失败",
+      "jsonSuccess": "配置导出成功",
+      "jsonError": "配置导出失败",
+      "markdownSuccess": "Markdown 导出成功",
+      "markdownError": "Markdown 导出失败",
+      "docxSuccess": "Word 导出成功",
+      "docxError": "Word 导出失败",
+      "pngSuccess": "PNG 导出成功",
+      "pngError": "PNG 导出失败",
+      "htmlSuccess": "HTML 导出成功",
+      "htmlError": "HTML 导出失败"
+    }
+  },
+  "workbench": {
+    "untitledResume": "简历名称",
+    "untitledDefault": "未命名简历",
+    "status": {
+      "overall": "整体状态：{label}",
+      "ready": "一切就绪",
+      "pending": "有待办",
+      "attention": "需处理",
+      "offline": "离线",
+      "syncFailed": "同步失败",
+      "syncing": "同步中...",
+      "synced": "已同步",
+      "lastSync": "上次同步 · {time}",
+      "pendingCount": "{count} 条待同步",
+      "retry": "重试",
+      "backupConfigured": "备份已配置",
+      "backupMissing": "未配置备份",
+      "clickToConfigure": "点击配置本地备份目录",
+      "configure": "去配置",
+      "completeness": "完整度 {score}%",
+      "missing": "缺：{items}",
+      "grammarPassed": "语法检查通过",
+      "grammarWarnings": "{count} 处语法警告",
+      "view": "查看"
+    },
+    "sidePanel": {
+      "layout": {
+        "title": "布局",
+        "addCustomSection": "添加模块",
+        "addCustomSectionOption": "添加自定义模块",
+        "standardSections": {
+          "skills": "专业技能",
+          "experience": "工作经验",
+          "projects": "项目经历",
+          "education": "教育经历",
+          "selfEvaluation": "自我评价",
+          "certificates": "证书作品"
+        }
+      },
+      "theme": {
+        "title": "主题色",
+        "custom": "自定义"
+      },
+      "typography": {
+        "title": "排版",
+        "font": {
+          "title": "字体",
+          "alibaba": "阿里巴巴普惠体",
+          "misans": "MiSans",
+          "notosanssc": "Noto Sans SC",
+          "sourcehanserifsc": "思源宋体",
+          "note": "MiSans 依据其许可免费商用；使用本项目时请保留 MiSans 字体说明。"
+        },
+        "lineHeight": {
+          "title": "行高",
+          "normal": "默认",
+          "relaxed": "适中",
+          "loose": "宽松"
+        },
+        "baseFontSize": {
+          "title": "基础字号"
+        },
+        "headerSize": {
+          "title": "模块标题字号"
+        },
+        "subheaderSize": {
+          "title": "模块项一级标题字号"
+        }
+      },
+      "spacing": {
+        "title": "间距",
+        "pagePadding": {
+          "title": "页边距"
+        },
+        "sectionSpacing": {
+          "title": "模块间距"
+        },
+        "paragraphSpacing": {
+          "title": "段落间距"
+        }
+      },
+      "style": {
+        "title": "样式",
+        "sectionTitleStyle": {
+          "title": "节标题大小写",
+          "none": "原样",
+          "capitalize": "首字母",
+          "uppercase": "全大写"
+        },
+        "dividerStyle": {
+          "title": "分割线样式",
+          "solid": "实线",
+          "dashed": "虚线",
+          "dotted": "点线",
+          "none": "无",
+          "note": "仅对使用下划线分割线的模板生效"
+        }
+      },
+      "mode": {
+        "title": "模式",
+        "useIconMode": {
+          "title": "图标模式"
+        },
+        "centerSubtitle": {
+          "title": "副标题居中"
+        },
+        "flexibleHeaderLayout": {
+          "title": "长标题模式"
+        },
+        "autoOnePage": {
+          "title": "自适应单页"
+        }
+      }
+    },
+    "basicPanel": {
+      "title": "资料",
+      "basicField": "基础字段",
+      "customField": "自定义字段",
+      "githubContributions": "Github贡献",
+      "layout": "布局",
+      "layoutLeft": "居左",
+      "layoutCenter": "居中",
+      "layoutRight": "居右",
+      "avatar": "头像",
+      "customFields": {
+        "placeholders": {
+          "label": "标签",
+          "value": "值"
+        },
+        "displayLabel": "显示标签",
+        "addButton": "添加自定义字段",
+        "duplicateWarning": "此标签与基础字段重复，建议修改以避免冲突"
+      },
+      "basicFields": {
+        "name": "姓名",
+        "title": "职位",
+        "email": "邮箱",
+        "phone": "电话",
+        "website": "个人网站",
+        "location": "地址",
+        "birthDate": "生日",
+        "employementStatus": "状态"
+      },
+      "fieldVisibility": {
+        "show": "显示",
+        "hide": "隐藏"
+      },
+      "validation": {
+        "emailInvalid": "请输入有效的邮箱地址，如 example@mail.com",
+        "phoneInvalid": "请输入有效的电话号码（7-20位数字，可含 +、-、空格）",
+        "phoneTooShort": "号码过短，手机号为11位",
+        "phoneTooLong": "号码过长，请检查是否有多余数字",
+        "phoneNonDigit": "请输入有效的电话号码，仅支持数字及 +、-、空格",
+        "locationTooShort": "地址信息过短，请补充更详细的地址"
+      },
+      "placeholders": {
+        "name": "请输入姓名",
+        "title": "请输入期望职位",
+        "email": "如 example@mail.com",
+        "phone": "如 13800138000 或 +86-138-0013-8000",
+        "location": "输入城市名称检索",
+        "employementStatus": "输入或选择当前状态",
+        "birthDate": "选择出生日期"
+      },
+      "suggestions": {
+        "statuses": "在职,离职,应届毕业生,在读,实习中,自由职业,兼职",
+        "locations": "北京市,上海市,天津市,重庆市,广州市,深圳市,珠海市,佛山市,东莞市,中山市,惠州市,江门市,汕头市,湛江市,茂名市,肇庆市,梅州市,揭阳市,潮州市,韶关市,河源市,阳江市,清远市,云浮市,汕尾市,杭州市,宁波市,温州市,绍兴市,嘉兴市,湖州市,金华市,台州市,衢州市,丽水市,舟山市,南京市,苏州市,无锡市,常州市,南通市,徐州市,扬州市,镇江市,泰州市,盐城市,淮安市,连云港市,宿迁市,成都市,绵阳市,德阳市,宜宾市,泸州市,南充市,达州市,自贡市,乐山市,内江市,遂宁市,广安市,眉山市,资阳市,攀枝花市,雅安市,广元市,巴中市,武汉市,宜昌市,襄阳市,荆州市,黄冈市,十堰市,孝感市,荆门市,咸宁市,鄂州市,黄石市,随州市,长沙市,株洲市,湘潭市,衡阳市,岳阳市,常德市,邵阳市,益阳市,郴州市,永州市,怀化市,娄底市,张家界市,济南市,青岛市,烟台市,潍坊市,临沂市,淄博市,济宁市,泰安市,聊城市,威海市,德州市,枣庄市,日照市,滨州市,菏泽市,东营市,郑州市,洛阳市,南阳市,许昌市,新乡市,周口市,安阳市,商丘市,驻马店市,信阳市,平顶山市,焦作市,开封市,漯河市,濮阳市,三门峡市,鹤壁市,济源市,福州市,厦门市,泉州市,漳州市,莆田市,宁德市,龙岩市,三明市,南平市,西安市,咸阳市,宝鸡市,渭南市,汉中市,延安市,安康市,榆林市,商洛市,铜川市,沈阳市,大连市,鞍山市,抚顺市,锦州市,营口市,本溪市,丹东市,辽阳市,盘锦市,葫芦岛市,铁岭市,朝阳市,阜新市,合肥市,芜湖市,蚌埠市,马鞍山市,安庆市,淮南市,阜阳市,黄山市,六安市,滁州市,铜陵市,宣城市,亳州市,池州市,宿州市,淮北市,昆明市,大理市,丽江市,曲靖市,玉溪市,保山市,昭通市,普洱市,临沧市,石家庄市,唐山市,保定市,邯郸市,廊坊市,秦皇岛市,沧州市,邢台市,衡水市,张家口市,承德市,贵阳市,遵义市,六盘水市,安顺市,毕节市,铜仁市,南宁市,柳州市,桂林市,玉林市,百色市,梧州市,钦州市,贵港市,北海市,河池市,防城港市,来宾市,崇左市,贺州市,太原市,大同市,运城市,临汾市,长治市,晋城市,晋中市,阳泉市,朔州市,忻州市,吕梁市,兰州市,天水市,白银市,庆阳市,平凉市,酒泉市,张掖市,武威市,定西市,金昌市,陇南市,嘉峪关市,南昌市,赣州市,九江市,宜春市,吉安市,上饶市,抚州市,景德镇市,萍乡市,新余市,鹰潭市,海口市,三亚市,儋州市,哈尔滨市,大庆市,齐齐哈尔市,牡丹江市,佳木斯市,鸡西市,双鸭山市,伊春市,七台河市,鹤岗市,绥化市,黑河市,长春市,吉林市,四平市,通化市,白城市,辽源市,松原市,白山市,呼和浩特市,包头市,赤峰市,鄂尔多斯市,呼伦贝尔市,通辽市,乌海市,巴彦淖尔市,乌兰察布市,银川市,吴忠市,石嘴山市,中卫市,固原市,西宁市,海东市,乌鲁木齐市,克拉玛依市,吐鲁番市,哈密市,库尔勒市,喀什市,拉萨市,日喀则市,林芝市,昌都市,山南市,那曲市,香港,澳门,台北市,高雄市,台中市,台南市,新北市"
+      }
+    },
+    "experiencePanel": {
+      "title": "工作经历",
+      "addButton": "添加工作经历",
+      "defaultProject": {
+        "company": "某科技有限公司",
+        "position": "高级前端工程师",
+        "date": "2020-至今",
+        "details": "负责公司核心产品..."
+      },
+      "placeholders": {
+        "company": "请输入公司名称",
+        "position": "请输入职位",
+        "date": "请输入工作时间",
+        "details": "请输入工作职责和成就"
+      }
+    },
+    "experienceItem": {
+      "labels": {
+        "company": "公司名称",
+        "position": "岗位",
+        "date": "工作时间",
+        "details": "工作职责"
+      },
+      "placeholders": {
+        "company": "请输入公司名称",
+        "position": "如：前端工程师",
+        "date": "如：2020-至今",
+        "details": "描述你在这份工作中的职责和成就"
+      },
+      "buttons": {
+        "edit": "编辑",
+        "save": "保存",
+        "cancel": "取消",
+        "delete": "删除"
+      },
+      "visibility": {
+        "show": "显示",
+        "hide": "隐藏"
+      }
+    },
+    "projectPanel": {
+      "title": "项目经历",
+      "addButton": "添加项目",
+      "defaultProject": {
+        "name": "个人项目",
+        "description": "项目描述",
+        "role": "负责内容",
+        "technologies": "技术栈",
+        "date": "2023.01 - 2023.06"
+      },
+      "placeholders": {
+        "name": "项目名称",
+        "description": "简要描述项目背景和目标",
+        "role": "你在项目中的角色和职责",
+        "technologies": "使用的技术和工具",
+        "date": "项目时间范围",
+        "link": "项目链接"
+      }
+    },
+    "projectItem": {
+      "labels": {
+        "name": "项目名称",
+        "role": "项目角色",
+        "date": "项目时间",
+        "description": "项目描述",
+        "link": "项目链接",
+        "linkLabel": "显示文字"
+      },
+      "placeholders": {
+        "name": "请输入项目名称",
+        "role": "你在项目中的角色",
+        "date": "项目时间范围",
+        "description": "简要描述项目背景和目标",
+        "link": "项目链接",
+        "linkLabel": "显示文字"
+      },
+      "hints": {
+        "linkLabel": "显示文字留空时，将自动显示域名或完整链接。链接仅支持 http:// 或 https:// 链接。"
+      },
+      "buttons": {
+        "edit": "编辑",
+        "save": "保存",
+        "cancel": "取消",
+        "delete": "删除"
+      },
+      "visibility": {
+        "show": "显示",
+        "hide": "隐藏"
+      }
+    },
+    "educationPanel": {
+      "title": "教育背景",
+      "addButton": "添加教育经历",
+      "defaultProject": {
+        "school": "学校名称",
+        "degree": "学历",
+        "major": "专业",
+        "date": "2020.09 - 2024.06"
+      },
+      "placeholders": {
+        "school": "请输入学校名称",
+        "degree": "请选择学历",
+        "major": "请输入专业名称",
+        "date": "请输入就读时间范围"
+      }
+    },
+    "educationItem": {
+      "labels": {
+        "school": "学校名称",
+        "degree": "学历",
+        "major": "专业",
+        "date": "就读时间",
+        "description": "学校简介",
+        "gpa": "GPA",
+        "startDate": "开始时间",
+        "endDate": "结束时间"
+      },
+      "placeholders": {
+        "school": "请输入学校名称",
+        "degree": "请选择学历",
+        "major": "请输入专业名称",
+        "date": "请输入就读时间范围",
+        "description": "请输入学校简介",
+        "gpa": "请输入GPA"
+      },
+      "buttons": {
+        "edit": "编辑",
+        "save": "保存",
+        "cancel": "取消",
+        "delete": "删除"
+      },
+      "visibility": {
+        "show": "显示",
+        "hide": "隐藏"
+      }
+    },
+    "certificatesPanel": {
+      "title": "证书作品",
+      "addButton": "添加照片或证书",
+      "tips": "支持点击上传或快捷键 (Cmd/Ctrl + V) 直接粘贴图片。拖动滑块可调整宽度实现横向拼接。",
+      "width": "宽度 (横向拼接占比)",
+      "delete": "删除",
+      "empty": "暂无图片，请上传或粘贴图片"
+    }
+  },
+  "field": {
+    "selectDate": "选择日期",
+    "enterYear": "输入年份",
+    "toPresent": "至今"
+  },
+  "richEditor": {
+    "bold": "加粗",
+    "italic": "斜体",
+    "underline": "下划线",
+    "link": "链接",
+    "linkPlaceholder": "输入链接，例如 https://example.com",
+    "linkApply": "应用",
+    "linkRemove": "移除",
+    "linkInvalid": "请输入有效链接",
+    "textColor": "文字颜色",
+    "backgroundColor": "背景颜色",
+    "alignLeft": "左对齐",
+    "alignCenter": "居中对齐",
+    "alignRight": "右对齐",
+    "alignJustify": "两端对齐",
+    "bulletList": "无序列表",
+    "orderedList": "有序列表",
+    "undo": "撤销",
+    "redo": "重做",
+    "strike": "删除线",
+    "indent": "增加缩进",
+    "outdent": "减少缩进",
+    "blockquote": "引用",
+    "codeBlock": "代码块",
+    "aiPolish": "AI 润色",
+    "aiPolishAction": "润色一下",
+    "paragraph": "正文",
+    "heading1": "标题 1",
+    "heading2": "标题 2",
+    "heading3": "标题 3",
+    "colors": {
+      "black": "黑色",
+      "darkGray": "深灰",
+      "gray": "灰色",
+      "red": "红色",
+      "orange": "橙色",
+      "orangeYellow": "橙黄",
+      "yellow": "黄色",
+      "yellowGreen": "黄绿",
+      "green": "绿色",
+      "cyan": "青色",
+      "lightBlue": "浅蓝",
+      "blue": "蓝色",
+      "purple": "紫色",
+      "magenta": "紫红",
+      "pink": "粉色"
+    }
+  },
+  "iconSelector": {
+    "all": "全部",
+    "searchPlaceholder": "搜索图标...",
+    "noMatchingIcons": "未找到匹配的图标",
+    "tryOtherKeywords": "请尝试其他搜索关键词",
+    "selectOtherCategory": "请选择其他分类",
+    "categories": {
+      "personal": "个人信息",
+      "education": "教育背景",
+      "experience": "工作经验",
+      "skills": "技能",
+      "languages": "语言",
+      "projects": "项目",
+      "achievements": "成就证书",
+      "hobbies": "兴趣爱好",
+      "social": "社交媒体",
+      "others": "其他"
+    },
+    "icons": {
+      "user": "用户",
+      "email": "邮箱",
+      "phone": "电话",
+      "address": "地址",
+      "website": "网站",
+      "mobile": "手机",
+      "education": "学历",
+      "school": "学校",
+      "major": "专业",
+      "library": "图书馆",
+      "scholarship": "奖学金",
+      "work": "工作",
+      "company": "公司",
+      "office": "办公室",
+      "dateRange": "日期范围",
+      "workTime": "工作时间",
+      "programming": "编程",
+      "system": "系统",
+      "database": "数据库",
+      "terminal": "终端",
+      "techStack": "技术栈",
+      "language": "语言",
+      "speaking": "口语",
+      "communication": "交流",
+      "project": "项目",
+      "branch": "分支",
+      "release": "发布",
+      "target": "目标",
+      "trophy": "奖杯",
+      "medal": "奖牌",
+      "star": "星级",
+      "interest": "兴趣",
+      "music": "音乐",
+      "art": "艺术",
+      "photography": "摄影",
+      "linkedin": "领英",
+      "twitter": "推特",
+      "facebook": "脸书",
+      "instagram": "照片",
+      "profile": "简介",
+      "review": "审核",
+      "filter": "筛选",
+      "link": "链接",
+      "salary": "薪资",
+      "idea": "创意",
+      "send": "发送",
+      "share": "分享",
+      "settings": "设置",
+      "search": "搜索",
+      "flag": "标记",
+      "bookmark": "收藏",
+      "thumbsUp": "点赞",
+      "skill": "技能"
+    }
+  },
+  "photoConfig": {
+    "title": "头像设置",
+    "description": "自定义您的简历头像",
+    "upload": {
+      "title": "在线链接",
+      "dragHint": "拖拽或点击上传图片",
+      "sizeLimit": "图片大小不能超过2MB",
+      "typeLimit": "请上传图片文件",
+      "urlPlaceholder": "输入图片链接",
+      "invalidUrl": "图片链接无效或无法访问，请尝试使用其他图片链接",
+      "timeout": "加载超时",
+      "loadError": "图片加载失败"
+    },
+    "config": {
+      "aspectRatio": "宽高比",
+      "size": "尺寸",
+      "width": "宽度",
+      "height": "高度",
+      "border-radius": "圆角",
+      "widthPlaceholder": "宽度",
+      "heightPlaceholder": "高度",
+      "ratios": {
+        "1:1": "1:1 正方形",
+        "4:3": "4:3 横版",
+        "3:4": "3:4 竖版",
+        "16:9": "16:9 宽屏",
+        "custom": "自定义"
+      },
+      "borderRadius": {
+        "none": "无",
+        "medium": "中等",
+        "full": "圆形",
+        "custom": "自定义",
+        "customPlaceholder": "自定义圆角大小"
+      }
+    },
+    "actions": {
+      "reset": "重置",
+      "close": "关闭",
+      "cancel": "取消",
+      "removePhoto": "删除头像"
+    }
+  },
+  "previewDock": {
+    "switchTemplate": "切换模板",
+    "grammarCheck": {
+      "idle": "AI语法纠错",
+      "checking": "检查中...",
+      "configurePrompt": "请先配置 ApiKey 和 模型Id",
+      "configureButton": "去配置",
+      "errorToast": "语法检查失败，请重试"
+    },
+    "sidePanel": {
+      "expand": "展开侧边栏",
+      "collapse": "收起侧边栏"
+    },
+    "editPanel": {
+      "expand": "展开编辑面板",
+      "collapse": "收起编辑面板"
+    },
+    "previewPanel": {
+      "expand": "展开预览面板",
+      "collapse": "收起预览面板"
+    },
+    "github": "GitHub",
+    "backToDashboard": "返回仪表盘",
+    "copyResume": {
+      "tooltip": "复制简历",
+      "success": "简历复制成功",
+      "error": "简历复制失败"
+    },
+    "export": {
+      "tooltip": "导出简历",
+      "pdf": "导出PDF",
+      "json": "导出JSON",
+      "markdown": "导出Markdown",
+      "print": "导出PDF(备份）"
+    },
+    "autoOnePage": {
+      "tooltip": "自动一页纸",
+      "enabled": "已开启一页纸模式",
+      "disabled": "已关闭一页纸模式",
+      "cannotFit": "内容较多，已尽量压缩但无法完美一页，建议精简内容, 也可在此基础上调节页边距、字体大小等左侧设置栏选项"
+    },
+    "backup": {
+      "configured": "备份已配置",
+      "notConfigured": "未配置备份目录",
+      "clickToConfigure": "点击前往设置"
+    },
+    "pageBreak": "第{pageNumber}页结束"
+  },
+  "aiPolishDialog": {
+    "title": "AI 润色",
+    "description": {
+      "ready": "填写可选的自定义要求后，点击「开始润色」",
+      "polishing": "正在为您润色内容...",
+      "finished": "已经为您优化了内容，请查看效果"
+    },
+    "error": {
+      "configRequired": "请先配置 AI 模型",
+      "polishFailed": "润色失败",
+      "applied": "已应用润色内容"
+    },
+    "content": {
+      "original": "原始内容",
+      "polished": "润色后的内容"
+    },
+    "customInstructions": "自定义要求",
+    "customInstructionsPlaceholder": "例如：请用更技术化的表述、突出量化成果、语气偏正式…（选填，留空则按默认规则润色）",
+    "button": {
+      "start": "开始润色",
+      "regenerate": "重新生成",
+      "generating": "生成中...",
+      "apply": "应用内容"
+    }
+  },
+  "templates": {
+    "switchTemplate": "切换模板"
+  },
+  "themeModal": {
+    "delete": {
+      "title": "确定要删除吗",
+      "description": "您确定要删除{title}吗？",
+      "confirmText": "删除",
+      "cancelText": "取消"
+    }
+  },
+  "grammarCheck": {
+    "title": "AI 语法检查",
+    "description": "发现 {count} 个建议优化项",
+    "exit": "退出检查",
+    "spelling": "错别字",
+    "punctuation": "标点符号",
+    "original": "原文",
+    "error_point": "错误点",
+    "suggestion": "建议修改",
+    "reason": "原因",
+    "accept": "应用",
+    "ignore": "忽略",
+    "found_issues": "发现 {count} 个问题",
+    "applied_success": "已应用修改",
+    "apply_error": "未找到对应文本，无法自动修改",
+    "no_errors_title": "太棒了！",
+    "no_errors_desc": "文档非常完美，没有发现任何错别字或标点错误。"
+  },
+  "faqDialog": {
+    "title": "使用帮助",
+    "description": "工作台常见问题与操作技巧，点击问题展开详细解答。",
+    "items": {
+      "browser-compatibility": {
+        "question": "推荐使用什么浏览器？",
+        "answer": "推荐使用最新版的 Chrome（谷歌浏览器）或 Edge 浏览器，以获得最佳排版和导出体验。部分旧版浏览器可能导致样式错乱或功能异常。"
+      },
+      "panel-layout": {
+        "question": "如何显示或隐藏工作区面板？",
+        "answer": "点击顶部导航栏的「布局」按钮，可以管理设置、编辑、预览三个面板的状态：\n\n• 停靠：固定显示在工作区中\n• 浮动：以悬浮窗口形式显示，可自由拖拽位置\n• 已隐藏：面板不可见，点击对应条目即可恢复\n\n当有面板被隐藏时，布局按钮上会出现橙色数字角标提示。"
+      },
+      "switch-template": {
+        "question": "如何切换简历模板？",
+        "answer": "点击顶部导航栏右侧的「模板」图标按钮（四格布局图标），即可打开模板选择面板，从多个预置模板中一键切换，切换后内容保持不变。"
+      },
+      "auto-one-page": {
+        "question": "如何让简历自动适配到一页？",
+        "answer": "在左侧「设置」面板中，找到「模式」分组，开启「自适应单页」开关。启用后系统会自动缩放内容以确保简历刚好填满一页，适合内容略多时使用。\n\n也可以通过调整「字体大小」、「行间距」、「段落间距」来手动控制排版密度。"
+      },
+      "drag-and-drop": {
+        "question": "如何拖拽调整简历模块顺序？",
+        "answer": "在左侧编辑面板的「布局」设置中，将光标悬停在模块卡片左侧的拖拽手柄（六个点图标）上，按住鼠标左键即可上下拖拽，重新排列各章节顺序。"
+      },
+      "export-methods": {
+        "question": "导出 PDF 和浏览器打印有什么区别？",
+        "answer": "• 导出 PDF：使用服务端高精度渲染，100% 还原排版效果，推荐正式投递时使用。\n\n• 浏览器打印：调用浏览器自带打印功能另存为 PDF，适合服务端繁忙或需要自定义打印边距时使用。\n\n此外还支持导出 DOCX、PNG 图片、HTML 及 JSON 备份格式。"
+      },
+      "export-failure": {
+        "question": "导出失败或排版错乱怎么办？",
+        "answer": "1. 推荐使用 Google Chrome 最新版以获得最佳兼容性。\n2. 若仍有问题，请在「无痕模式」中重试，排除浏览器插件干扰。\n3. 或使用导出菜单中的「打印」选项，在打印预览中选择「另存为 PDF」作为备用方案。"
+      },
+      "data-safety": {
+        "question": "数据会丢失吗？如何恢复误操作？",
+        "answer": "数据实时自动保存到浏览器本地，无需手动操作。\n\n• 版本历史：点击顶部「文件」菜单 → 版本历史，可查看并恢复任意历史版本。\n• AI 快照：重要修改前，可在文件菜单中手动创建 AI 快照作为对比基准。\n• JSON 备份：通过「文件 → 导出 JSON」将完整数据备份到本地文件，随时可导入恢复。"
+      }
+    }
+  },
+  "versionHistory": {
+    "title": "版本历史",
+    "description": "查看和恢复简历的历史版本",
+    "loading": "正在加载版本...",
+    "noVersions": "暂无版本记录",
+    "versionLabel": "v{number}",
+    "latest": "最新",
+    "synced": "已同步",
+    "local": "仅本地",
+    "restore": "恢复此版本",
+    "justNow": "刚刚",
+    "minutesAgo": "{count} 分钟前",
+    "hoursAgo": "{count} 小时前",
+    "daysAgo": "{count} 天前",
+    "viewDiff": "查看变更",
+    "hideDiff": "收起变更",
+    "noDiff": "与当前版本无差异",
+    "fields": {
+      "basic": "基本信息",
+      "education": "教育经历",
+      "experience": "工作经历",
+      "projects": "项目经历",
+      "skills": "技能清单",
+      "certificates": "证书奖项",
+      "customSections": "自定义模块",
+      "selfEvaluation": "自我评价",
+      "title": "简历标题",
+      "theme": "主题配置",
+      "layout": "布局配置"
+    },
+    "restoreConflictTitle": "确认恢复版本",
+    "restoreConflictDesc": "恢复 v{version} 将覆盖当前简历，以下模块将发生变更：",
+    "affectedModules": "共 {count} 个模块将变更",
+    "cancel": "取消",
+    "confirmRestore": "确认恢复"
+  },
+  "aiSnapshot": {
+    "title": "AI 快照",
+    "description": "生成当前版本的 AI 优化快照",
+    "creating": "正在生成快照...",
+    "generating": "正在生成 AI 摘要...",
+    "createSuccess": "AI 快照创建成功",
+    "createFailed": "AI 快照创建失败",
+    "configRequired": "请先配置 AI 模型",
+    "success": "AI 快照生成成功",
+    "failed": "AI 快照生成失败",
+    "retry": "重试",
+    "changes": "变更详情",
+    "highlights": "重要亮点",
+    "suggestions": "优化建议"
+  },
+  "shareLink": {
+    "title": "分享简历",
+    "description": "创建分享链接，与他人共享您的简历",
+    "shareCenter": "分享中心",
+    "passwordProtect": "密码保护",
+    "passwordPlaceholder": "设置访问密码（可选）",
+    "confirmPasswordPlaceholder": "确认密码",
+    "passwordMismatch": "两次输入的密码不一致",
+    "expiry": "有效期",
+    "never": "永不过期",
+    "maxViews": "最大访问次数",
+    "maxViewsPlaceholder": "不限制",
+    "customLimit": "自定义限制",
+    "allowDownload": "允许下载",
+    "allowDownloadDesc": "允许访客下载简历数据",
+    "showWatermark": "显示水印",
+    "showWatermarkDesc": "在分享页面叠加水印，防止截图泄露",
+    "cancel": "取消",
+    "create": "创建链接",
+    "creating": "创建中...",
+    "createSuccess": "分享链接创建成功",
+    "createFailed": "创建失败",
+    "copied": "已复制到剪贴板",
+    "copyFailed": "复制失败",
+    "copyLink": "复制链接",
+    "createdTitle": "分享链接已创建！",
+    "createdDesc": "点击下方链接可复制分享地址",
+    "passwordProtected": "有密码保护",
+    "expiresAt": "过期时间",
+    "viewsMax": "次访问上限",
+    "watermarkOn": "水印开启",
+    "done": "完成",
+    "createAnother": "再创建一个",
+    "viewLinks": "已有链接",
+    "hideLinks": "收起列表",
+    "active": "有效",
+    "disabled": "已禁用",
+    "views": "次浏览",
+    "deleteSuccess": "删除成功",
+    "deleteFailed": "删除失败"
+  },
+  "sharePage": {
+    "loading": "正在加载简历...",
+    "passwordRequired": "需要密码访问",
+    "passwordDesc": "此简历设置了密码保护，请输入访问密码",
+    "verifyButton": "验证并查看",
+    "wrongPassword": "密码错误，请重试",
+    "expired": "此分享链接已过期",
+    "maxViewsReached": "此分享链接已达到最大访问次数",
+    "invalidLink": "分享链接无效或已失效",
+    "loadFailed": "加载失败，请稍后重试",
+    "accessDenied": "无法访问",
+    "backHome": "返回首页",
+    "protected": "受保护",
+    "download": "下载",
+    "sharedResume": "共享简历",
+    "noContent": "暂无简历内容",
+    "poweredBy": "Powered by Resume Factory"
+  },
+  "resumeSync": {
+    "syncing": "正在同步...",
+    "syncSuccess": "同步成功",
+    "syncFailed": "同步失败",
+    "lastSync": "上次同步",
+    "pendingChanges": "{count} 条待同步",
+    "autoSyncEnabled": "自动同步已开启（每5分钟）"
+  },
+  "sync": {
+    "offline": "离线",
+    "offlineDesc": "网络未连接，数据仅保存在本地",
+    "syncError": "同步失败",
+    "pushing": "推送中",
+    "pulling": "拉取中",
+    "resolving": "解决冲突",
+    "completed": "同步完成",
+    "syncing": "同步中",
+    "syncingDesc": "正在同步数据到云端...",
+    "pending": "待同步",
+    "pendingCount": "{count} 条待同步",
+    "synced": "已同步",
+    "syncedDesc": "所有数据已同步到云端",
+    "lastSync": "上次同步: {time}",
+    "retry": "重试",
+    "conflictLocalWins": "本地优先",
+    "conflictServerWins": "服务端优先",
+    "conflictMerged": "智能合并",
+    "conflictResolved": "冲突已解决",
+    "pullSuccess": "拉取 {count} 个版本更新",
+    "pushSuccess": "推送 {count} 条数据到云端",
+    "autoSnapshotCreated": "自动快照已创建",
+    "queueProcessing": "队列处理中...",
+    "justNow": "刚刚",
+    "minutesAgo": "{count} 分钟前",
+    "hoursAgo": "{count} 小时前"
+  },
+  "deviceSettings": {
+    "title": "设备与安全",
+    "uuidCopied": "已复制到剪贴板",
+    "binding": "绑定中...",
+    "bindSuccess": "设备绑定成功",
+    "bindFailed": "绑定失败",
+    "settingPassword": "设置中...",
+    "verifying": "验证中...",
+    "passwordSetSuccess": "密码设置成功",
+    "passwordSetFailed": "密码设置失败",
+    "verifySuccess": "验证成功",
+    "verifyFailed": "密码错误",
+    "passwordMismatch": "两次密码不一致",
+    "protected": "已保护",
+    "bound": "已绑定"
+  },
+  "analytics": {
+    "shareLinks": {
+      "title": "分享链接访问",
+      "description": "查看你的简历分享链接访问情况",
+      "refresh": "刷新",
+      "totalViews": "总访问次数",
+      "totalLinks": "分享链接总数",
+      "loading": "正在加载数据...",
+      "error": "加载失败，请检查网络或服务状态",
+      "noLinks": "暂无分享链接",
+      "noLinksHint": "在工作台创建分享链接后可查看",
+      "resume": "简历",
+      "expires": "到期",
+      "disabled": "已停用",
+      "unlimited": "无限制",
+      "quotaUsage": "配额使用 {percent}%",
+      "loadError": "加载失败"
+    },
+    "aiUsage": {
+      "title": "AI 使用统计",
+      "description": "最近 30 天的 AI 功能调用汇总",
+      "noUsage": "暂无 AI 使用记录",
+      "noUsageHint": "在工作台使用 AI 功能后将显示数据",
+      "totalCalls": "调用次数",
+      "estimatedTokens": "估算 Token",
+      "featureDistribution": "功能分布",
+      "dailyTokens": "每日 Token 消耗",
+      "lastUsed": "最后使用",
+      "times": "次",
+      "features": {
+        "polish": "AI 润色",
+        "copilot": "AI Copilot",
+        "jd-tailor": "JD 匹配",
+        "diagnose": "简历体检",
+        "cover-letter": "求职信",
+        "bullet-enhance": "Bullet 增强",
+        "grammar": "语法检查"
+      }
+    },
+    "resumeActivity": {
+      "title": "编辑活跃度",
+      "description": "过去一年简历编辑记录 · 数据来自本地 SQLite",
+      "loading": "加载数据库...",
+      "noActivity": "暂无编辑记录",
+      "noActivityHint": "在工作台编辑简历后此处将自动显示数据",
+      "resumeCount": "简历数",
+      "totalVersions": "总版本数",
+      "activeDays": "活跃天数",
+      "versionSaves": "次版本保存",
+      "noEdits": "无编辑",
+      "less": "少",
+      "more": "多"
+    }
+  },
+  "device": {
+    "uuid": "设备 UUID",
+    "uuidCopied": "已复制到剪贴板",
+    "bindToDevice": "绑定设备到服务端",
+    "binding": "绑定中...",
+    "bindSuccess": "设备绑定成功",
+    "bindFailed": "绑定失败",
+    "setPassword": "设置二级密码",
+    "setPasswordDesc": "二级密码用于设备验证，保护您的简历数据安全",
+    "verifyPassword": "验证密码",
+    "verifyPasswordDesc": "请输入您的二级密码以继续操作",
+    "changePassword": "更改密码",
+    "newPassword": "新密码",
+    "confirmPassword": "确认密码",
+    "currentPassword": "当前密码",
+    "passwordPlaceholder": "6-32位，包含字母和数字",
+    "confirmPasswordPlaceholder": "再次输入密码",
+    "settingPassword": "设置中...",
+    "setPasswordBtn": "设置密码",
+    "verifying": "验证中...",
+    "verify": "验证",
+    "saving": "保存中...",
+    "saveNewPassword": "保存新密码",
+    "back": "返回",
+    "passwordSetSuccess": "密码设置成功",
+    "passwordSetFailed": "密码设置失败",
+    "verifySuccess": "验证成功",
+    "verifyFailed": "密码错误",
+    "passwordMismatch": "两次密码不一致",
+    "protected": "已保护",
+    "bound": "已绑定",
+    "loading": "加载中...",
+    "weak": "弱",
+    "medium": "中",
+    "strong": "强",
+    "generalShortcuts": "通用",
+    "aiShortcuts": "AI",
+    "panelShortcuts": "面板",
+    "shortcutHint": "点击录制快捷键，按 Escape 取消",
+    "resetAll": "重置全部",
+    "resetSuccess": "快捷键已重置",
+    "systemConflict": "系统热键冲突",
+    "hotkeyConflict": "与 {label} 冲突"
+  }
+}

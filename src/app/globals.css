@@ -1,0 +1,433 @@
+@import url("https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Geist+Mono&display=swap");
+@import "../components/ui/liquid-button.css";
+@import "../components/ui/liquid-cursor.css";
+@import "../../node_modules/dockview-core/dist/styles/dockview.css";
+@import "../styles/dockview-theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* 隐藏数字输入框自带的上下箭头 */
+@layer utilities {
+  .no-spinner::-webkit-inner-spin-button,
+  .no-spinner::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+
+  .no-spinner {
+    -moz-appearance: textfield;
+  }
+}
+
+@layer base {
+  :root {
+    /* ElevenLabs Design System - Light Mode */
+    --background: 0 0% 100%; /* #ffffff - Pure White */
+    --foreground: 0 0% 0%; /* #000000 - Black */
+    --card: 0 0% 100%; /* #ffffff */
+    --card-foreground: 0 0% 0%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 0%;
+    --primary: 0 0% 0%; /* #000000 - Black primary */
+    --primary-foreground: 0 0% 100%; /* White on black */
+    --secondary: 30 17% 94%; /* #f5f2ef - Warm Stone */
+    --secondary-foreground: 0 0% 0%;
+    --muted: 30 10% 46%; /* #777169 - Warm Gray */
+    --muted-foreground: 0 0% 31%; /* #4e4e4e - Dark Gray */
+    --accent: 0 0% 96%; /* #f5f5f5 - Light Gray */
+    --accent-foreground: 0 0% 0%;
+    --destructive: 0 60% 35%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 71% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 0%;
+    --border: 0 0% 90%; /* #e5e5e5 */
+    --input: 0 0% 90%;
+    --ring: 0 0% 0%;
+    --radius: 0.75rem;
+    --chart-1: 0 0% 0%;
+    --chart-2: 30 10% 46%;
+    --chart-3: 30 17% 94%;
+    --chart-4: 0 0% 90%;
+    --chart-5: 0 0% 31%;
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 0 0% 0%;
+    --sidebar-primary: 0 0% 0%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 0 0% 96%;
+    --sidebar-accent-foreground: 0 0% 0%;
+    --sidebar-border: 0 0% 90%;
+    --sidebar-ring: 0 0% 0%;
+  }
+  /* 通用滚动条样式 */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+    border-radius: 4px;
+  }
+
+  /* show horizontal scrollbar */
+  ::-webkit-scrollbar-thumb:horizontal {
+    background: rgba(0, 0, 0, 0.12);
+    border-radius: 4px;
+  }
+
+  ::-webkit-scrollbar-thumb:horizontal:hover {
+    background: rgba(0, 0, 0, 0.2);
+  }
+
+  .dark {
+    /* ElevenLabs Design System - Dark Mode */
+    --background: 0 0% 4%; /* #0a0a0a */
+    --foreground: 0 0% 94%; /* #f0f0f0 */
+    --card: 0 0% 8%; /* #141414 */
+    --card-foreground: 0 0% 94%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 94%;
+    --primary: 0 0% 94%; /* #f0f0f0 - Light primary in dark */
+    --primary-foreground: 0 0% 4%;
+    --secondary: 0 0% 12%; /* Dark surface */
+    --secondary-foreground: 0 0% 82%;
+    --muted: 20 5% 38%; /* #8a8580 - Dark warm gray */
+    --muted-foreground: 0 0% 63%; /* #a0a0a0 */
+    --accent: 0 0% 12%;
+    --accent-foreground: 0 0% 94%;
+    --destructive: 0 60% 40%;
+    --destructive-foreground: 0 0% 94%;
+    --success: 142 71% 45%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 0%;
+    --border: 0 0% 17%; /* #2a2a2a */
+    --input: 0 0% 17%;
+    --ring: 0 0% 94%;
+    --chart-1: 0 0% 94%;
+    --chart-2: 20 5% 38%;
+    --chart-3: 0 0% 12%;
+    --chart-4: 0 0% 17%;
+    --chart-5: 0 0% 63%;
+
+    --sidebar-background: 0 0% 4%;
+    --sidebar-foreground: 0 0% 82%;
+    --sidebar-primary: 0 0% 94%;
+    --sidebar-primary-foreground: 0 0% 4%;
+    --sidebar-accent: 0 0% 10%;
+    --sidebar-accent-foreground: 0 0% 94%;
+    --sidebar-border: 0 0% 14%;
+    --sidebar-ring: 0 0% 94%;
+  }
+}
+
+@layer base {
+  html {
+    scrollbar-gutter: stable;
+  }
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family:
+      "Inter",
+      "PingFang SC",
+      system-ui,
+      -apple-system,
+      sans-serif;
+    font-feature-settings:
+      "rlig" 1,
+      "calt" 1;
+    letter-spacing: 0.16px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body.workbench-body-lock {
+    overflow-y: hidden;
+  }
+
+  /* Display font for home page headings */
+  .font-display {
+    font-family: "Inter", "PingFang SC", system-ui, sans-serif;
+    font-weight: 300;
+  }
+
+  /* Apply serif to all headings globally except in resume preview */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-serif;
+  }
+
+  /* Reset headings in resume preview to inherit or use sans */
+  #resume-preview h1,
+  #resume-preview h2,
+  #resume-preview h3,
+  #resume-preview h4,
+  #resume-preview h5,
+  #resume-preview h6 {
+    font-family: inherit;
+  }
+
+  ::-moz-selection {
+    @apply text-primary-foreground bg-primary;
+  }
+
+  /* Fix Chrome extension screenshot problem, no impact on this project */
+  img,
+  svg {
+    @apply inline-block;
+  }
+}
+
+/* ElevenLabs Shadow System */
+@layer utilities {
+  /* Inset border shadow - ultra subtle edge definition */
+  .shadow-inset-border {
+    box-shadow:
+      rgb(255, 255, 255) 0px 0px 0px 0px inset,
+      rgba(0, 0, 0, 0.075) 0px 0px 0px 0.5px inset;
+  }
+
+  /* Outline ring shadow - shadow-as-border */
+  .shadow-outline-ring {
+    box-shadow:
+      rgba(0, 0, 0, 0.06) 0px 0px 0px 1px,
+      rgba(0, 0, 0, 0.04) 0px 1px 2px,
+      rgba(0, 0, 0, 0.04) 0px 2px 4px;
+  }
+
+  /* Card elevation - button/card */
+  .shadow-card {
+    box-shadow:
+      rgba(0, 0, 0, 0.4) 0px 0px 1px,
+      rgba(0, 0, 0, 0.04) 0px 4px 4px;
+  }
+
+  /* Warm lift - featured CTAs */
+  .shadow-warm {
+    box-shadow: rgba(78, 50, 23, 0.04) 0px 6px 16px;
+  }
+
+  /* Dark mode shadows */
+  .dark .shadow-inset-border {
+    box-shadow:
+      rgba(255, 255, 255, 0.03) 0px 0px 0px 0px inset,
+      rgba(255, 255, 255, 0.06) 0px 0px 0px 0.5px inset;
+  }
+
+  .dark .shadow-outline-ring {
+    box-shadow:
+      rgba(255, 255, 255, 0.06) 0px 0px 0px 1px,
+      rgba(0, 0, 0, 0.2) 0px 1px 2px,
+      rgba(0, 0, 0, 0.15) 0px 2px 4px;
+  }
+
+  .dark .shadow-card {
+    box-shadow:
+      rgba(0, 0, 0, 0.6) 0px 0px 1px,
+      rgba(0, 0, 0, 0.2) 0px 4px 4px;
+  }
+
+  .dark .shadow-warm {
+    box-shadow: rgba(0, 0, 0, 0.3) 0px 6px 16px;
+  }
+}
+
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+  33% {
+    transform: translate(30px, -50px) scale(1.1);
+  }
+  66% {
+    transform: translate(-20px, 20px) scale(0.9);
+  }
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+@keyframes tilt {
+  0%,
+  50%,
+  100% {
+    transform: rotate(0deg);
+  }
+  25% {
+    transform: rotate(0.5deg);
+  }
+  75% {
+    transform: rotate(-0.5deg);
+  }
+}
+
+@keyframes gradient-xy {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes visit-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fire-pop {
+  from {
+    transform: scale(0) rotate(-20deg);
+  }
+  to {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+.animate-blob {
+  animation: blob 7s infinite;
+}
+
+.animate-tilt {
+  animation: tilt 10s infinite linear;
+}
+
+.animate-gradient-xy {
+  animation: gradient-xy 15s ease infinite;
+}
+
+.animation-delay-2000 {
+  animation-delay: 2s;
+}
+
+.animation-delay-4000 {
+  animation-delay: 4s;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* View Transition API for theme switching */
+::view-transition-old(root),
+::view-transition-new(root) {
+  animation: none;
+  mix-blend-mode: normal;
+}
+
+/* New view always on top during transition */
+::view-transition-new(root) {
+  z-index: 9999;
+}
+
+::view-transition-old(root) {
+  z-index: 1;
+}
+
+/* Fallback overlay for browsers without View Transition API */
+.theme-transition-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  will-change: transform, opacity;
+}
+
+/* ========================================================================
+   Fancy dropdown menu (Uiverse-inspired)
+   Opt-in by adding `fancy-menu` className to DropdownMenuContent.
+   - Each menu item slides right on highlight with a blue indicator bar
+   ======================================================================== */
+.fancy-menu {
+  overflow: visible !important;
+  padding: 10px !important;
+}
+
+/* Menu items: smooth slide + left-indicator */
+.fancy-menu [role="menuitem"] {
+  position: relative;
+  border: 2px solid transparent;
+  transition:
+    margin 0.4s cubic-bezier(0.23, 1, 0.32, 1),
+    background-color 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    filter 0.3s ease,
+    transform 0.3s ease;
+}
+
+/* Blue indicator bar (appears on highlight) */
+.fancy-menu [role="menuitem"]::before {
+  content: "";
+  position: absolute;
+  top: 22%;
+  left: -12px;
+  width: 3px;
+  height: 56%;
+  background-color: hsl(var(--primary));
+  border-radius: 3px;
+  opacity: 0;
+  transform: scaleY(0.6);
+  transform-origin: center;
+  transition:
+    opacity 0.3s ease,
+    transform 0.3s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+/* Radix sets data-highlighted on the currently focused/hovered item */
+.fancy-menu [role="menuitem"][data-highlighted] {
+  margin-left: 14px;
+  border-color: hsl(var(--border) / 0.8);
+  background-color: hsl(var(--accent)) !important;
+  color: hsl(var(--foreground)) !important;
+}
+
+.fancy-menu [role="menuitem"][data-highlighted]::before {
+  opacity: 1;
+  transform: scaleY(1);
+}
+
+/* Separators and labels: softer when siblings blur, stay clean */
+.fancy-menu [role="separator"],
+.fancy-menu [role="presentation"] {
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fancy-menu,
+  .fancy-menu > *,
+  .fancy-menu [role="menuitem"],
+  .fancy-menu [role="menuitem"]::before {
+    transition: none !important;
+  }
+  .fancy-menu:hover > *:not(:hover) {
+    filter: none;
+    transform: none;
+    opacity: 1;
+  }
+}
+
+/* Rolling word character animation helpers */

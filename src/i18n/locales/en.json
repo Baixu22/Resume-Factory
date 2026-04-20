@@ -1,0 +1,1540 @@
+{
+  "common": {
+    "title": "Resume Factory",
+    "subtitle": "AI Driven Resume Editor",
+    "description": "Resume Factory is a professional AI-powered resume builder, free and privacy-first. No registration required, all data stored locally with multi-format export support.",
+    "dashboard": "Dashboard",
+    "edit": "Edit",
+    "delete": "Delete",
+    "newResume": "New Resume",
+    "copy": "Copy",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "deleteSuccess": "Deleted successfully",
+    "deleteModuleConfirm": "Are you sure you want to delete this module? This action cannot be undone.",
+    "configured": "Configured",
+    "notConfigured": "Not configured"
+  },
+  "home": {
+    "header": {
+      "title": "Resume Factory",
+      "startButton": "Get Started",
+      "features": "Features",
+      "pricing": "Pricing",
+      "about": "About",
+      "login": "Login",
+      "register": "Register",
+      "dashboard": "Dashboard"
+    },
+    "hero": {
+      "badge": "Smart Resume Creation",
+      "titlePrefix": "Make Resume Creation ",
+      "wordConnector": "and ",
+      "titleSuffix": "",
+      "wordPairs": [
+        ["Simple", "Smart"],
+        ["Fast", "Elegant"],
+        ["Quick", "Professional"],
+        ["Easy", "Refined"]
+      ],
+      "subtitle": "Resume Factory uses AI technology to help you quickly create professional resumes. No registration required, free to use, with secure data storage.",
+      "cta": "Get Started",
+      "secondary": "Browse Templates",
+      "todayVisits": "Today",
+      "totalVisits": "Total",
+      "fold": {
+        "stamp": "Certified File<br />Dept A",
+        "footerLeft": "Internal Use",
+        "backText": "SH &middot; BJ &middot; SZ &middot; HZ",
+        "titleLine1": "Career",
+        "titleLine2": "Script",
+        "titleLine3": "Plan",
+        "subtitle": "The Career Script",
+        "producerLabel": "Produced by",
+        "workshopName": "Resume Factory",
+        "statusLabel": "Status",
+        "statusValue": "Finalized",
+        "mobileTitle": "Career Script Plan"
+      }
+    },
+    "features": {
+      "title": "Why Choose Resume Factory?",
+      "subtitle": "We provide an all-in-one resume solution to make your job search journey smoother",
+      "ai": {
+        "badge": "AI Smart Check",
+        "title": "Smart Detection, Professional Advice",
+        "description": "Built-in smart grammar check, automatically identifies inappropriate expressions, provides professional modification suggestions, making your resume more outstanding.",
+        "item1": "Intelligent enhancement",
+        "item1_description": "AI automatically optimizes content expression, making your resume more professional",
+        "item2": "Grammar check",
+        "item2_description": "Automatically detects and corrects grammar and spelling errors",
+        "item3": "Smart polish",
+        "item3_description": "One-click polish to make your resume stand out from the crowd"
+      },
+      "storage": {
+        "badge": "Local Storage",
+        "title": "Data Security, Privacy First",
+        "description": "All resume data is fully stored locally, no need to worry about privacy leaks. Support data export backup, ensure your resume data is always available.",
+        "item1": "Local file storage",
+        "item1_description": "Resume data securely stored on your computer's hard drive",
+        "item2": "Multiple export formats",
+        "item2_description": "Support PDF and JSON format export",
+        "item3": "Data export backup",
+        "item3_description": "Export your data as backup, never lose your work"
+      },
+      "preview": {
+        "badge": "Real-time Preview",
+        "title": "What You See Is What You Get",
+        "description": "Edit and preview your resume in real-time. Switch between multiple professional templates instantly, ensuring your resume looks perfect on any device.",
+        "item1": "Real-time preview of editing effects",
+        "item1_description": "See changes instantly as you type",
+        "item2": "Multiple export format support",
+        "item2_description": "Export to PDF with pixel-perfect formatting",
+        "item3": "Professional template switching",
+        "item3_description": "Preview your resume in different layouts instantly"
+      },
+      "templates": {
+        "badge": "Templates",
+        "title": "Professional Templates, One Click Away",
+        "description": "Curated templates across industries — tech, finance, design and more. Switch styles instantly without reformatting.",
+        "item1": "Multi-industry coverage",
+        "item1_description": "Templates covering tech, finance, design and more",
+        "item2": "One-click switch",
+        "item2_description": "Switch template styles instantly without reformatting",
+        "item3": "Regular updates",
+        "item3_description": "New templates added regularly to keep up with trends"
+      },
+      "sync": {
+        "badge": "Cross-Device Sync",
+        "title": "Seamless Multi-Device Experience",
+        "description": "Sync your resume data across all your devices with our secure cloud backup system. Never worry about losing your work again.",
+        "item1": "Automatic sync",
+        "item1_description": "Your changes are automatically synced to the cloud",
+        "item2": "Version history",
+        "item2_description": "Track changes and restore previous versions anytime",
+        "item3": "Offline access",
+        "item3_description": "Access your resumes even without internet connection"
+      },
+      "analytics": {
+        "badge": "Smart Analytics",
+        "title": "Data-Driven Job Search",
+        "description": "Track resume performance with visit analytics, device management, and sharing insights to optimize your job search strategy.",
+        "item1": "Visit tracking",
+        "item1_description": "Know when and how many times your resume was viewed",
+        "item2": "Device management",
+        "item2_description": "Secure your account with device binding and password protection",
+        "item3": "Share link analytics",
+        "item3_description": "Track clicks and engagement on shared resume links"
+      },
+      "security": {
+        "badge": "Enterprise Security",
+        "title": "Bank-Level Data Protection",
+        "description": "Your data is protected with industry-leading encryption and security measures. Device binding and secondary password add extra layers of protection.",
+        "item1": "Device binding",
+        "item1_description": "Bind your account to trusted devices for enhanced security",
+        "item2": "Secondary password",
+        "item2_description": "Add an extra layer of protection with a secondary password",
+        "item3": "Local encryption",
+        "item3_description": "All data is encrypted before being stored locally"
+      }
+    },
+    "news": {
+      "label": "News",
+      "content": "New AI Resume Enhancement Feature is Live"
+    },
+    "footer": {
+      "copyright": " 2025 Resume Factory. All rights reserved."
+    },
+    "changelog": "Changelog",
+    "cta": {
+      "title": "Start Your New Career Chapter",
+      "description": "Start using Resume Factory now to create an impressive resume",
+      "button": "Start Using for Free"
+    },
+    "faq": {
+      "title": "Frequently Asked Questions",
+      "items": [
+        {
+          "question": "Is Resume Factory free to use?",
+          "answer": "Resume Factory is currently free, meeting basic resume creation needs. The open-source version's features will remain unchanged"
+        },
+        {
+          "question": "Is my resume data secure?",
+          "answer": "Yes, very secure. Resume Factory uses local storage, meaning all your data is stored on your own device with no cloud storage, ensuring complete privacy protection."
+        },
+        {
+          "question": "What export formats are supported?",
+          "answer": "We currently support PDF export, ensuring your resume maintains consistent formatting on any device. We plan to support more export formats in the future."
+        },
+        {
+          "question": "How can I sync across devices?",
+          "answer": "We provide JSON configuration export, allowing you to save your resume settings in JSON format, accessible anytime, anywhere, on any device."
+        },
+        {
+          "question": "How customizable is it?",
+          "answer": "We offer rich customization options, including colors, layouts, and more, allowing you to adjust your resume style according to personal preferences and industry requirements."
+        },
+        {
+          "question": "Do I need to register an account?",
+          "answer": "No registration is required. You can start using Resume Factory immediately. All data is stored locally on your device."
+        },
+        {
+          "question": "What AI features are available?",
+          "answer": "We offer AI-powered resume enhancement, grammar checking, JD matching, resume diagnosis, cover letter generation, and bullet point optimization. Multiple AI providers are supported including OpenAI, Claude, Gemini, and more."
+        },
+        {
+          "question": "How many templates are available?",
+          "answer": "We provide multiple professional templates including Modern, Elegant, Cambridge, Timeline, Sidebar Pro, and Editorial styles. More templates are regularly added."
+        },
+        {
+          "question": "Can I track who viewed my resume?",
+          "answer": "Yes, our visit tracking feature records when your resume is viewed, including visit counts and timestamps. You can view detailed analytics in your dashboard."
+        }
+      ]
+    }
+  },
+  "dashboard": {
+    "sidebar": {
+      "appName": "Resume Factory",
+      "resumes": "Resumes",
+      "settings": "Settings",
+      "templates": "Templates",
+      "ai": "AI Config",
+      "analytics": "Insights",
+      "collapse": "Collapse sidebar",
+      "expand": "Expand sidebar"
+    },
+    "resumes": {
+      "created": "Created At",
+      "synced": "Synced Files",
+      "view": "View",
+      "myResume": "My Resumes",
+      "heroTitle": "Welcome back, keep building your resume assets",
+      "heroDescription": "Manage resumes, switch templates, configure AI services, and keep improving your job materials with data-driven insights.",
+      "backupStatus": "Backup status: {status}",
+      "create": "Create Resume",
+      "goTemplates": "Go to Templates",
+      "goInsights": "Go to Insights",
+      "newResume": "New Resume",
+      "newResumeDescription": "Create a new resume to get started.",
+      "import": "Import Resume",
+      "untitled": "Untitled Resume",
+      "importSuccess": "Configuration imported successfully",
+      "importError": "Import failed, please check the file format",
+      "importDialog": {
+        "title": "Import Resume",
+        "jsonTitle": "Import JSON",
+        "jsonDescription": "Import an exported resume config file (.json)",
+        "pdfTitle": "Import PDF",
+        "pdfDescription": "Use Gemini into structured resume data",
+        "importing": "Importing, please wait...",
+        "geminiConfigRequired": "Please configure Gemini API Key and Model ID in AI settings first",
+        "pdfSuccess": "PDF imported successfully",
+        "pdfError": "PDF import failed. Please check PDF content or Gemini configuration"
+      },
+      "notice": {
+        "title": "Attention",
+        "description": "It is recommended to configure a resume backup folder in the settings to prevent your data from being lost when the browser cache is cleared",
+        "goToSettings": "Go to Settings"
+      },
+      "deleteConfirmTitle": "Confirm Delete Resume?",
+      "deleteConfirmDescription": "This action cannot be undone. This will permanently delete this resume and remove the data from your device.",
+      "createDialog": {
+        "title": "Create New Resume",
+        "description": "Start a new resume from a blank template",
+        "tabs": {
+          "fromTemplate": "From Template",
+          "uploadFile": "Upload File"
+        },
+        "namePlaceholder": "Name",
+        "switchTemplate": "Switch Template",
+        "cancel": "Cancel",
+        "create": "Create",
+        "blankTitle": "Blank Resume",
+        "startFromBlank": "Start from Blank",
+        "startFromTemplate": "Start from Template",
+        "blankCardDescription": "Use a default built-in layout and start from scratch.",
+        "blankThumbnailDescription": "Start with a clean page and shape a code-driven resume with complete creative control.",
+        "createNow": "Create Now",
+        "backToGrid": "Back to template grid",
+        "blankPreviewDescription": "Choose a blank page and build everything from zero, without any preset constraints.",
+        "useThisTemplate": "Use This Template",
+        "sample": {
+          "company": "Google",
+          "position": "Senior Software Engineer",
+          "present": "Present",
+          "workDescription": "Led the frontend team and improved page performance by 40%."
+        }
+      }
+    },
+    "settings": {
+      "title": "Settings",
+      "subtitle": "Manage your app preferences and data",
+      "heroDescription": "Manage navigation mode, theme, sync directory, and shortcuts so your workspace stays consistent, stable, and efficient.",
+      "toggleNavigationMode": "Toggle navigation mode",
+      "controlCenter": "Control Center",
+      "navMode": {
+        "title": "Navigation Mode",
+        "description": "Choose how the app navigation is displayed.",
+        "sidebar": "Sidebar",
+        "sidebarDesc": "Fixed sidebar on the left",
+        "dock": "Dock Bar",
+        "dockDesc": "Floating dock bar at the bottom",
+        "light": "Light",
+        "dark": "Dark",
+        "system": "System",
+        "themeLabel": "Theme",
+        "themeDesc": "Choose a theme that suits you"
+      },
+      "syncDirectory": {
+        "title": "Sync Directory",
+        "description": "Choose a folder to sync and backup your resumes.",
+        "currentSyncFolder": "Current Sync Folder",
+        "noFolderConfigured": "No folder configured",
+        "changeFolder": "Change Folder",
+        "selectFolder": "Select Folder"
+      },
+      "sync": {
+        "title": "Sync Directory",
+        "description": "Choose a folder to sync and backup your resumes.",
+        "select": "Select Folder",
+        "connected": "Connected",
+        "disconnected": "Disconnected",
+        "browserNotSupported": "Your browser does not support directory selection. Please use a modern browser.",
+        "removeFolder": "Remove synced folder"
+      },
+      "storage": {
+        "title": "Storage",
+        "description": "View resume storage usage and manage backups.",
+        "resumeCount": "Resumes",
+        "spaceUsed": "Space Used",
+        "hint": "Data is stored locally in your browser. Regular backups are recommended.",
+        "backup": "Backup Data",
+        "backupSuccess": "Data backed up successfully",
+        "clear": "Clear All Data",
+        "clearConfirm": "Are you sure you want to clear all resume data? This action cannot be undone.",
+        "clearSuccess": "Data cleared successfully",
+        "noData": "No data available to backup"
+      },
+      "data": {
+        "title": "Data Management",
+        "description": "Export, import, or clear your resume data.",
+        "export": "Export Data",
+        "import": "Import Data",
+        "clear": "Clear All Data",
+        "exportSuccess": "Data exported successfully",
+        "importSuccess": "Data imported successfully",
+        "importError": "Import failed, please check the file format",
+        "noData": "No data available to export",
+        "clearConfirm": "Are you sure you want to clear all resume data? This action cannot be undone.",
+        "clearSuccess": "Data cleared successfully"
+      },
+      "shortcuts": {
+        "title": "Shortcuts",
+        "description": "Common keyboard shortcuts. Click a key to re-record.",
+        "save": "Save Resume",
+        "undo": "Undo",
+        "preview": "Focus Preview",
+        "exportPdf": "Export PDF",
+        "aiPolish": "AI Polish",
+        "aiCopilot": "AI Copilot",
+        "grammarCheck": "Grammar Check",
+        "versionHistory": "Version History",
+        "aiSnapshot": "AI Smart Snapshot",
+        "shareResume": "Share Resume",
+        "goDashboard": "Go to Dashboard",
+        "toggleSidePanel": "Toggle Side Panel",
+        "toggleEditPanel": "Toggle Edit Panel",
+        "togglePreviewPanel": "Toggle Preview Panel",
+        "hint": "Click a key to re-record. Press Esc to cancel.",
+        "resetAll": "Reset All",
+        "resetSuccess": "Shortcuts reset to defaults",
+        "saveSuccess": "Resume saved",
+        "previewFocus": "Preview focused",
+        "exportSuccess": "PDF exported successfully",
+        "exportError": "PDF export failed"
+      },
+      "about": {
+        "title": "About",
+        "description": "App version and license info.",
+        "version": "Version",
+        "license": "License",
+        "author": "Author"
+      },
+      "device": {
+        "title": "Device & Security",
+        "description": "Manage device identity and secondary password to protect your resume data",
+        "uuid": "Device UUID",
+        "uuidCopied": "Copied to clipboard",
+        "bindToDevice": "Bind device to server",
+        "binding": "Binding...",
+        "bindSuccess": "Device bound successfully",
+        "bindFailed": "Binding failed",
+        "setPassword": "Set Secondary Password",
+        "verifyPassword": "Verify Password",
+        "changePassword": "Change Password",
+        "currentPassword": "Current Password",
+        "newPassword": "New Password",
+        "confirmPassword": "Confirm Password",
+        "passwordPlaceholder": "6-32 chars, letters and numbers",
+        "settingPassword": "Setting...",
+        "verifying": "Verifying...",
+        "passwordSetSuccess": "Password set successfully",
+        "passwordSetFailed": "Failed to set password",
+        "verifySuccess": "Verification successful",
+        "verifyFailed": "Incorrect password",
+        "passwordMismatch": "Passwords do not match",
+        "protected": "Protected",
+        "bound": "Bound"
+      },
+      "visitLog": {
+        "title": "Visit Statistics",
+        "description": "View your resume visit records and statistics",
+        "totalVisits": "Total Visits",
+        "todayVisits": "Today's Visits",
+        "unsyncedCount": "Unsynced",
+        "syncNow": "Sync Now",
+        "syncing": "Syncing...",
+        "syncSuccess": "Sync successful",
+        "syncFailed": "Sync failed",
+        "recentVisits": "Recent Visits",
+        "noVisits": "No visit records yet"
+      },
+      "ai": {
+        "title": "AI Configuration",
+        "subtitle": "Provider Matrix",
+        "heroDescription": "Manage AI providers, model parameters, and invocation entry points in one place so the editor's intelligent features always have stable configuration.",
+        "providerCount": "Providers",
+        "currentProvider": "Current Provider",
+        "configuredCount": "Configured",
+        "currentStatus": "Current Status",
+        "currentProviderButton": "Current Provider",
+        "generalSettings": "General Settings",
+        "heroBadgeFallback": "AI Config",
+        "currentModel": "Current Model",
+        "selectModel": "Select Model",
+        "getApiKey": "Get API Key",
+        "doubao": {
+          "title": "Doubao",
+          "description": "Get API key from Volcengine",
+          "apiKey": "Doubao API Key",
+          "modelId": "Model ID"
+        },
+        "deepseek": {
+          "title": "DeepSeek",
+          "description": "Get API key from DeepSeek Platform",
+          "apiKey": "DeepSeek API Key"
+        },
+        "openai": {
+          "title": "OpenAI",
+          "description": "Obtain the API key at OpenAI or an open platform compatible with the OpenAI format",
+          "apiKey": "OpenAI API Key",
+          "modelId": "Model ID",
+          "apiEndpoint": "API Endpoint, example: https://openai.example.org/v1"
+        },
+        "gemini": {
+          "title": "Gemini",
+          "description": "Supports polish, grammar check, and PDF image resume import. Recommended model: gemini-flash-latest",
+          "apiKey": "Gemini API Key",
+          "modelId": "Gemini Model ID"
+        },
+        "claude": {
+          "title": "Claude",
+          "description": "By Anthropic. Best for enterprise compliance, 128K context, ideal for legal and financial documents",
+          "apiKey": "Claude API Key",
+          "modelId": "Model ID (default: claude-sonnet-4-20250514)"
+        },
+        "qwen": {
+          "title": "Qwen",
+          "description": "By Alibaba Cloud. Supports 48 languages, excellent Chinese performance, global coverage",
+          "apiKey": "Qwen API Key",
+          "modelId": "Model ID (default: qwen-turbo)"
+        },
+        "ernie": {
+          "title": "ERNIE",
+          "description": "By Baidu. Lowest price, strong Chinese understanding, ideal for large-scale content generation",
+          "apiKey": "ERNIE API Key",
+          "modelId": "Model ID (default: ernie-4.0-8k)"
+        },
+        "mistral": {
+          "title": "Mistral AI",
+          "description": "European AI leader, open-source models, high-performance inference, multilingual support",
+          "apiKey": "Mistral API Key",
+          "modelId": "Model ID (default: mistral-large-latest)"
+        },
+        "moonshot": {
+          "title": "Moonshot (Kimi)",
+          "description": "By Moonshot AI. Excellent long-context understanding, supports 200K tokens, strong Chinese performance",
+          "apiKey": "Moonshot API Key",
+          "modelId": "Model ID (default: moonshot-v1-8k)"
+        },
+        "zhipu": {
+          "title": "Zhipu AI (GLM)",
+          "description": "From Tsinghua. GLM-4-Flash free tier available. Strong coding and long-context capabilities",
+          "apiKey": "Zhipu API Key",
+          "modelId": "Model ID (default: glm-4-flash)"
+        },
+        "groq": {
+          "title": "Groq",
+          "description": "Dedicated LPU inference chip. Fastest inference in the industry. OpenAI-compatible with generous free tier",
+          "apiKey": "Groq API Key",
+          "modelId": "Model ID (default: llama-3.3-70b-versatile)"
+        },
+        "xai": {
+          "title": "xAI (Grok)",
+          "description": "By Elon Musk's xAI. Grok model with real-time web access. OpenAI-compatible API",
+          "apiKey": "xAI API Key",
+          "modelId": "Model ID (default: grok-2-latest)"
+        },
+        "siliconflow": {
+          "title": "SiliconFlow",
+          "description": "Leading Chinese inference platform. Aggregates DeepSeek, Qwen, GLM and more at competitive prices",
+          "apiKey": "SiliconFlow API Key",
+          "modelId": "Model ID (default: deepseek-ai/DeepSeek-V3)"
+        },
+        "hunyuan": {
+          "title": "Hunyuan (Tencent)",
+          "description": "By Tencent. Hunyuan LLM optimized for Chinese, enterprise-grade stability, OpenAI-compatible",
+          "apiKey": "Hunyuan API Key",
+          "modelId": "Model ID (default: hunyuan-turbos-latest)"
+        }
+      }
+    },
+    "templates": {
+      "title": "Templates",
+      "useTemplate": "Use this template",
+      "useTemplateSuccess": "Resume created successfully",
+      "heroEyebrow": "Template Studio",
+      "heroDescription": "Explore built-in resume templates, preview visual styles, and create a new resume from the layout that best fits your role.",
+      "backToResumes": "Back to Resumes",
+      "allTemplates": "All Templates",
+      "libraryBadge": "Template Library",
+      "visible": "Visible",
+      "category": "Category",
+      "colors": "Colors",
+      "library": "Library",
+      "categoryAll": "All",
+      "categorySingle": "Single",
+      "categoryDouble": "Two-Column",
+      "categoryCreative": "Creative",
+      "browseByLayout": "Browse by layout",
+      "themeColor": "Theme color",
+      "pickColorHint": "Click to pick a color",
+      "classic": {
+        "name": "Classic",
+        "description": "Professional and concise traditional layout"
+      },
+      "modern": {
+        "name": "Two Column",
+        "description": "Classic two-column layout, highlighting personal characteristics"
+      },
+      "leftRight": {
+        "name": "Section Title Background",
+        "description": "Distinctive section titles with background color"
+      },
+      "timeline": {
+        "name": "Timeline Layout",
+        "description": "Timeline style, emphasizing chronological order of experiences"
+      },
+      "minimalist": {
+        "name": "Minimalist",
+        "description": "Large amount of whitespace, clean and pure layout style"
+      },
+      "elegant": {
+        "name": "Elegant",
+        "description": "Centered title single-column design, with a touch of elegance"
+      },
+      "creative": {
+        "name": "Creative",
+        "description": "Visual contrast design, vibrant and personalized"
+      },
+      "editorial": {
+        "name": "Editorial",
+        "description": "Luxurious blend of bold serif and refined sans-serif typography"
+      },
+      "cambridge": {
+        "name": "Cambridge",
+        "description": "Top banner design with elegant academic style, perfect for executive positions"
+      },
+      "infographic": {
+        "name": "Infographic",
+        "description": "Modern infographic style with icon blocks and strong visual impact"
+      },
+      "sidebar-pro": {
+        "name": "Sidebar Pro",
+        "description": "Professional sidebar design with fixed info panel and main content area"
+      }
+    },
+    "analytics": {
+      "title": "Insights",
+      "subtitle": "Analytics Hub",
+      "heroDescription": "Track sharing, AI usage, and editing activity in one place to understand the health and momentum of your resume workflow.",
+      "backToResumes": "Back to Resumes",
+      "aiProviders": "AI Providers",
+      "overview": "Insight Overview",
+      "generalSettings": "General Settings",
+      "shareData": "Share Data",
+      "aiUsage": "AI Usage",
+      "editingActivity": "Editing Activity",
+      "analysisView": "Analysis View"
+    }
+  },
+  "editorHeader": {
+    "moreActions": "More actions",
+    "file": "File",
+    "importJson": "Import JSON",
+    "exportJson": "Export JSON",
+    "versionCompare": "Version Compare",
+    "copyResume": "Copy Resume",
+    "switchTemplate": "Switch Template",
+    "aiTools": "AI Tools",
+    "resumeDiagnose": "Resume Diagnose",
+    "coverLetter": "AI Cover Letter",
+    "bulletEnhance": "Bullet Enhance",
+    "switchToLight": "Switch to Light",
+    "switchToDark": "Switch to Dark",
+    "copyDialogTitle": "Copy current resume?",
+    "copyDialogDescription": "A new duplicate will be created from the current content, and you will be redirected to continue editing the new copy.",
+    "copyDialogConfirm": "Confirm Copy",
+    "share": "Share",
+    "dataFormat": "Data Format",
+    "resumeManagement": "Resume Management",
+    "timeline": "Version Timeline",
+    "backup": "Backup",
+    "aiAssistant": "AI Assistant",
+    "aiToolset": "AI Toolset",
+    "diagnoseDesc": "Overall diagnosis · spot weak areas",
+    "coverLetterGenerate": "Generate Cover Letter",
+    "coverLetterDesc": "Based on resume · tailored drafting",
+    "bulletEnhanceDesc": "Sharpen bullets · quantify impact",
+    "layout": "Layout",
+    "layoutManagement": "Panel layout management",
+    "panelState": "Panel State",
+    "presetLayout": "Preset Layouts",
+    "resetLayout": "Reset Default Layout",
+    "editorPreview": "Editor + Preview",
+    "previewOnly": "Preview Only",
+    "docked": "Docked",
+    "floating": "Floating",
+    "hidden": "Hidden",
+    "settingsPanel": "Settings",
+    "editorPanel": "Editor",
+    "previewPanel": "Preview",
+    "panelHiddenHint": "Panel hidden · click Layout to restore"
+  },
+  "pdfExport": {
+    "button": {
+      "export": "Export",
+      "exportPdf": "Export PDF (Server)",
+      "exportDocx": "Word (.doc)",
+      "exportPng": "PNG Image",
+      "exportHtml": "HTML",
+      "exportJson": "Export JSON Config",
+      "exportMarkdown": "Export Markdown",
+      "exporting": "Exporting...",
+      "exportingJson": "Exporting...",
+      "exportingMarkdown": "Exporting...",
+      "exportingDocx": "Exporting Word...",
+      "exportingPng": "Exporting PNG...",
+      "exportingHtml": "Exporting HTML...",
+      "print": "Browser Print"
+    },
+    "toast": {
+      "success": "PDF exported successfully",
+      "error": "PDF export failed",
+      "jsonSuccess": "Configuration exported successfully",
+      "jsonError": "Configuration export failed",
+      "markdownSuccess": "Markdown exported successfully",
+      "markdownError": "Markdown export failed",
+      "docxSuccess": "Word exported successfully",
+      "docxError": "Word export failed",
+      "pngSuccess": "PNG exported successfully",
+      "pngError": "PNG export failed",
+      "htmlSuccess": "HTML exported successfully",
+      "htmlError": "HTML export failed"
+    }
+  },
+  "previewDock": {
+    "switchTemplate": "Switch Template",
+    "grammarCheck": {
+      "idle": "AI Grammar Check",
+      "checking": "Checking...",
+      "configurePrompt": "Please configure AI Model",
+      "configureButton": "Configure",
+      "errorToast": "Grammar check failed, please try again"
+    },
+    "sidePanel": {
+      "expand": "Expand Side Panel",
+      "collapse": "Collapse Side Panel"
+    },
+    "editPanel": {
+      "expand": "Expand Edit Panel",
+      "collapse": "Collapse Edit Panel"
+    },
+    "previewPanel": {
+      "expand": "Expand Preview Panel",
+      "collapse": "Collapse Preview Panel"
+    },
+    "github": "GitHub",
+    "backToDashboard": "Back to Dashboard",
+    "copyResume": {
+      "tooltip": "Copy Resume",
+      "success": "Resume copied successfully",
+      "error": "Failed to copy resume"
+    },
+    "export": {
+      "tooltip": "Export Resume",
+      "pdf": "Export PDF",
+      "json": "Export JSON",
+      "markdown": "Export Markdown",
+      "print": "Print"
+    },
+    "autoOnePage": {
+      "tooltip": "Auto Fit One Page",
+      "enabled": "One page mode enabled",
+      "disabled": "One page mode disabled",
+      "cannotFit": "Too much content. Optimized as much as possible but cannot fit on one page. Try simplifying the content or adjusting margins and font size in the sidebar."
+    },
+    "backup": {
+      "configured": "Backup Configured",
+      "notConfigured": "Backup Not Configured",
+      "clickToConfigure": "Click to configure"
+    },
+    "pageBreak": "End of Page {pageNumber}"
+  },
+  "workbench": {
+    "untitledResume": "Resume title",
+    "untitledDefault": "Untitled Resume",
+    "status": {
+      "overall": "Overall status: {label}",
+      "ready": "All good",
+      "pending": "Pending",
+      "attention": "Needs attention",
+      "offline": "Offline",
+      "syncFailed": "Sync failed",
+      "syncing": "Syncing...",
+      "synced": "Synced",
+      "lastSync": "Last sync · {time}",
+      "pendingCount": "{count} pending",
+      "retry": "Retry",
+      "backupConfigured": "Backup configured",
+      "backupMissing": "Backup not configured",
+      "clickToConfigure": "Click to configure local backup folder",
+      "configure": "Configure",
+      "completeness": "Completeness {score}%",
+      "missing": "Missing: {items}",
+      "grammarPassed": "Grammar check passed",
+      "grammarWarnings": "{count} grammar warnings",
+      "view": "View"
+    },
+    "sidePanel": {
+      "layout": {
+        "title": "Layout",
+        "addCustomSection": "Add Module",
+        "addCustomSectionOption": "Add Custom Section",
+        "standardSections": {
+          "skills": "Skills",
+          "experience": "Experience",
+          "projects": "Projects",
+          "education": "Education",
+          "selfEvaluation": "Self Evaluation",
+          "certificates": "Certificates"
+        }
+      },
+      "theme": {
+        "title": "Theme Color",
+        "custom": "Custom"
+      },
+      "typography": {
+        "title": "Typography",
+        "font": {
+          "title": "Font",
+          "alibaba": "Alibaba PuHuiTi",
+          "misans": "MiSans",
+          "notosanssc": "Noto Sans SC",
+          "sourcehanserifsc": "Source Han Serif SC",
+          "note": "MiSans is used under its free commercial license. Keep MiSans attribution when distributing this project."
+        },
+        "lineHeight": {
+          "title": "Line Height",
+          "normal": "Default",
+          "relaxed": "Relaxed",
+          "loose": "Loose"
+        },
+        "baseFontSize": {
+          "title": "Base Font Size"
+        },
+        "headerSize": {
+          "title": "Section Header Size"
+        },
+        "subheaderSize": {
+          "title": "Subsection Header Size"
+        }
+      },
+      "spacing": {
+        "title": "Spacing",
+        "pagePadding": {
+          "title": "Page Padding"
+        },
+        "sectionSpacing": {
+          "title": "Section Spacing"
+        },
+        "paragraphSpacing": {
+          "title": "Paragraph Spacing"
+        }
+      },
+      "style": {
+        "title": "Style",
+        "sectionTitleStyle": {
+          "title": "Section Title Case",
+          "none": "Default",
+          "capitalize": "Title Case",
+          "uppercase": "ALL CAPS"
+        },
+        "dividerStyle": {
+          "title": "Divider Style",
+          "solid": "Solid",
+          "dashed": "Dashed",
+          "dotted": "Dotted",
+          "none": "None",
+          "note": "Applies only to templates that use a bottom-border divider"
+        }
+      },
+      "mode": {
+        "title": "Mode",
+        "useIconMode": {
+          "title": "Icon Mode"
+        },
+        "centerSubtitle": {
+          "title": "Center Subtitle"
+        },
+        "flexibleHeaderLayout": {
+          "title": "Long Title"
+        },
+        "autoOnePage": {
+          "title": "Auto Single Page"
+        }
+      }
+    },
+    "basicPanel": {
+      "title": "Profile",
+      "avatar": "Avatar",
+      "basicField": "Basic",
+      "customField": "Custom",
+      "layout": "Align",
+      "customFields": {
+        "placeholders": {
+          "label": "Label",
+          "value": "Value"
+        },
+        "displayLabel": "Show label",
+        "addButton": "Add Custom Field",
+        "duplicateWarning": "This label duplicates a preset field. Consider using a different name."
+      },
+      "basicFields": {
+        "name": "Name",
+        "title": "Title",
+        "email": "Email",
+        "phone": "Phone",
+        "website": "Website",
+        "location": "Location",
+        "birthDate": "Birth Date",
+        "employementStatus": "Employ"
+      },
+      "fieldVisibility": {
+        "show": "Show",
+        "hide": "Hide"
+      },
+      "validation": {
+        "emailInvalid": "Please enter a valid email address, e.g. example@mail.com",
+        "phoneInvalid": "Please enter a valid phone number (7–20 digits, may include +, -, spaces)",
+        "phoneTooShort": "Number too short, expected 11 digits",
+        "phoneTooLong": "Number too long, please check for extra digits",
+        "phoneNonDigit": "Only digits, +, -, spaces and () are allowed",
+        "locationTooShort": "Location is too short, please provide more detail"
+      },
+      "placeholders": {
+        "name": "Enter your name",
+        "title": "Enter your desired position",
+        "email": "e.g. example@mail.com",
+        "phone": "e.g. 555-123-4567 or +1-555-123-4567",
+        "location": "Type to search cities",
+        "employementStatus": "Type or select status",
+        "birthDate": "Select birth date"
+      },
+      "suggestions": {
+        "statuses": "Employed,Looking for work,Fresh Graduate,Student,Intern,Freelancer,Part-time",
+        "locations": "New York NY,San Francisco CA,Los Angeles CA,Chicago IL,Seattle WA,Boston MA,Austin TX,Denver CO,Atlanta GA,Washington DC,Portland OR,San Diego CA,Dallas TX,Houston TX,Phoenix AZ,Philadelphia PA,San Jose CA,Miami FL,Minneapolis MN,Remote"
+      },
+      "githubContributions": "GitHub Contributions"
+    },
+    "experiencePanel": {
+      "title": "Work Experience",
+      "addButton": "Add Work Experience",
+      "defaultProject": {
+        "company": "Tech Company Ltd.",
+        "position": "Senior Frontend Engineer",
+        "date": "2020-Present",
+        "details": "Responsible for core product development..."
+      },
+      "placeholders": {
+        "company": "company name",
+        "position": "job title",
+        "date": "employment period",
+        "details": "job responsibilities and achievements"
+      }
+    },
+    "experienceItem": {
+      "labels": {
+        "company": "Company Name",
+        "position": "Position",
+        "date": "Employment Period",
+        "details": "Job Responsibilities"
+      },
+      "placeholders": {
+        "company": "Enter company name",
+        "position": "e.g., Frontend Engineer",
+        "date": "e.g., 2020-Present",
+        "details": "Describe your responsibilities and achievements in this role"
+      },
+      "buttons": {
+        "edit": "Edit",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete"
+      },
+      "visibility": {
+        "show": "Show",
+        "hide": "Hide"
+      }
+    },
+    "projectPanel": {
+      "title": "Project Experience",
+      "addButton": "Add Project",
+      "defaultProject": {
+        "name": "Personal Project",
+        "description": "Project Description",
+        "role": "Responsibilities",
+        "date": "2023.01 - 2023.06"
+      },
+      "placeholders": {
+        "name": "Project Name",
+        "description": "Briefly describe project background and goals",
+        "role": "Your role and responsibilities in the project",
+        "date": "Project time range",
+        "link": "Project link "
+      }
+    },
+    "projectItem": {
+      "labels": {
+        "name": "Project Name",
+        "role": "Project Role",
+        "date": "Project Period",
+        "description": "Project Description",
+        "technologies": "Tech Stack",
+        "link": "Project Link",
+        "linkLabel": "Display Text"
+      },
+      "placeholders": {
+        "name": "Enter project name",
+        "role": "Your role in the project",
+        "date": "Project time range",
+        "description": "Briefly describe project background and goals",
+        "technologies": "Technologies and tools used",
+        "link": "Project link",
+        "linkLabel": "Display text"
+      },
+      "hints": {
+        "linkLabel": "If display text is empty, the domain or full URL will be shown automatically. Only http:// and https:// links are supported."
+      },
+      "buttons": {
+        "edit": "Edit",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete"
+      },
+      "visibility": {
+        "show": "Show",
+        "hide": "Hide"
+      }
+    },
+    "educationPanel": {
+      "title": "Education",
+      "addButton": "Add Education",
+      "defaultProject": {
+        "school": "School Name",
+        "degree": "Degree",
+        "major": "Major",
+        "date": "2020.09 - 2024.06"
+      },
+      "placeholders": {
+        "school": "Enter school name",
+        "degree": "Select degree",
+        "major": "Enter major",
+        "date": "Enter study period"
+      }
+    },
+    "educationItem": {
+      "labels": {
+        "school": "School Name",
+        "degree": "Degree",
+        "major": "Major",
+        "date": "Study Period",
+        "description": "Description",
+        "gpa": "GPA",
+        "location": "Location",
+        "startDate": "Start Date",
+        "endDate": "End Date"
+      },
+      "placeholders": {
+        "school": "Enter school name",
+        "degree": "Select degree",
+        "major": "Enter major",
+        "date": "Enter study time range",
+        "description": "Enter school description",
+        "gpa": "Enter GPA",
+        "location": "Enter location"
+      },
+      "buttons": {
+        "edit": "Edit",
+        "save": "Save",
+        "cancel": "Cancel",
+        "delete": "Delete"
+      },
+      "visibility": {
+        "show": "Show",
+        "hide": "Hide"
+      }
+    },
+    "certificatesPanel": {
+      "title": "Certificates",
+      "addButton": "Add Certificate",
+      "tips": "Upload or paste (Cmd/Ctrl + V) images directly. Adjust width ratio for horizontal layout.",
+      "width": "Width (%)",
+      "delete": "Delete",
+      "empty": "No images yet. Please upload or paste images."
+    }
+  },
+  "field": {
+    "selectDate": "Select Date",
+    "enterYear": "Enter Year",
+    "toPresent": "To Present"
+  },
+  "richEditor": {
+    "bold": "Bold",
+    "italic": "Italic",
+    "underline": "Underline",
+    "link": "Link",
+    "linkPlaceholder": "Enter a URL, for example https://example.com",
+    "linkApply": "Apply",
+    "linkRemove": "Remove",
+    "linkInvalid": "Please enter a valid URL",
+    "textColor": "Text Color",
+    "backgroundColor": "Background Color",
+    "alignLeft": "Align Left",
+    "alignCenter": "Align Center",
+    "alignRight": "Align Right",
+    "alignJustify": "Justify",
+    "bulletList": "Bullet List",
+    "orderedList": "Ordered List",
+    "undo": "Undo",
+    "redo": "Redo",
+    "strike": "Strikethrough",
+    "indent": "Indent",
+    "outdent": "Outdent",
+    "blockquote": "Quote",
+    "codeBlock": "Code Block",
+    "aiPolish": "AI Polish",
+    "aiPolishAction": "Polish",
+    "paragraph": "Paragraph",
+    "heading1": "Heading 1",
+    "heading2": "Heading 2",
+    "heading3": "Heading 3",
+    "colors": {
+      "black": "Black",
+      "darkGray": "Dark Gray",
+      "gray": "Gray",
+      "red": "Red",
+      "orange": "Orange",
+      "orangeYellow": "Orange Yellow",
+      "yellow": "Yellow",
+      "yellowGreen": "Yellow Green",
+      "green": "Green",
+      "cyan": "Cyan",
+      "lightBlue": "Light Blue",
+      "blue": "Blue",
+      "purple": "Purple",
+      "magenta": "Magenta",
+      "pink": "Pink"
+    }
+  },
+  "iconSelector": {
+    "all": "All",
+    "searchPlaceholder": "Search icons...",
+    "noMatchingIcons": "No matching icons found",
+    "tryOtherKeywords": "Please try other search keywords",
+    "selectOtherCategory": "Please select another category",
+    "categories": {
+      "personal": "Personal Info",
+      "education": "Education",
+      "experience": "Work Experience",
+      "skills": "Skills",
+      "languages": "Languages",
+      "projects": "Projects",
+      "achievements": "Achievements",
+      "hobbies": "Hobbies",
+      "social": "Social Media",
+      "others": "Others"
+    },
+    "icons": {
+      "user": "User",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "website": "Website",
+      "mobile": "Mobile",
+      "education": "Education",
+      "school": "School",
+      "major": "Major",
+      "library": "Library",
+      "scholarship": "Scholarship",
+      "work": "Work",
+      "company": "Company",
+      "office": "Office",
+      "dateRange": "Date Range",
+      "workTime": "Work Time",
+      "programming": "Programming",
+      "system": "System",
+      "database": "Database",
+      "terminal": "Terminal",
+      "techStack": "Tech Stack",
+      "language": "Language",
+      "speaking": "Speaking",
+      "communication": "Communication",
+      "project": "Project",
+      "branch": "Branch",
+      "release": "Release",
+      "target": "Target",
+      "trophy": "Trophy",
+      "medal": "Medal",
+      "star": "Star",
+      "interest": "Interest",
+      "music": "Music",
+      "art": "Art",
+      "photography": "Photography",
+      "linkedin": "LinkedIn",
+      "twitter": "Twitter",
+      "facebook": "Facebook",
+      "instagram": "Instagram",
+      "profile": "Profile",
+      "review": "Review",
+      "filter": "Filter",
+      "link": "Link",
+      "salary": "Salary",
+      "idea": "Idea",
+      "send": "Send",
+      "share": "Share",
+      "settings": "Settings",
+      "search": "Search",
+      "flag": "Flag",
+      "bookmark": "Bookmark",
+      "thumbsUp": "Thumbs Up",
+      "skill": "Skill"
+    }
+  },
+  "aiPolishDialog": {
+    "title": "AI Polish",
+    "description": {
+      "ready": "Add optional instructions, then click \"Start polish\"",
+      "polishing": "Polishing your content...",
+      "finished": "Content has been optimized, please check the result"
+    },
+    "error": {
+      "configRequired": "Please configure AI model first",
+      "polishFailed": "Polish failed",
+      "applied": "Polish content applied"
+    },
+    "content": {
+      "original": "Original Content",
+      "polished": "Polished Content"
+    },
+    "customInstructions": "Custom instructions",
+    "customInstructionsPlaceholder": "e.g. Use more technical terms, highlight metrics, keep tone formal… (optional)",
+    "button": {
+      "start": "Start polish",
+      "regenerate": "Regenerate",
+      "generating": "Generating...",
+      "apply": "Apply Content"
+    }
+  },
+  "photoConfig": {
+    "title": "Photo Settings",
+    "description": "Customize your resume photo",
+    "upload": {
+      "title": "Online Link",
+      "dragHint": "Drag and drop or click to upload image",
+      "sizeLimit": "Image size must not exceed 2MB",
+      "typeLimit": "Please upload an image file",
+      "urlPlaceholder": "Enter image link",
+      "invalidUrl": "Invalid image URL or inaccessible, please try another image link",
+      "timeout": "Loading timeout",
+      "loadError": "Failed to load image"
+    },
+    "config": {
+      "aspectRatio": "Aspect Ratio",
+      "size": "Size",
+      "width": "Width",
+      "height": "Height",
+      "border-radius": "Border Radius",
+      "widthPlaceholder": "Width",
+      "heightPlaceholder": "Height",
+      "ratios": {
+        "1:1": "1:1 Square",
+        "4:3": "4:3 Landscape",
+        "3:4": "3:4 Portrait",
+        "16:9": "16:9 Widescreen",
+        "custom": "Custom"
+      },
+      "borderRadius": {
+        "none": "None",
+        "medium": "Medium",
+        "full": "Circle",
+        "custom": "Custom",
+        "customPlaceholder": "Custom border radius"
+      }
+    },
+    "actions": {
+      "reset": "Reset",
+      "close": "Close",
+      "cancel": "Cancel",
+      "removePhoto": "Remove Photo"
+    }
+  },
+  "templates": {
+    "switchTemplate": "Switch Template"
+  },
+  "themeModal": {
+    "delete": {
+      "title": "Confirm Deletion",
+      "description": "Are you sure you want to delete {title}?",
+      "confirmText": "Delete",
+      "cancelText": "Cancel"
+    }
+  },
+  "grammarCheck": {
+    "title": "AI Grammar Check",
+    "description": "Found {count} suggestions",
+    "exit": "Exit",
+    "spelling": "Spelling",
+    "punctuation": "Punctuation",
+    "original": "Original",
+    "error_point": "Error",
+    "suggestion": "Suggestion",
+    "reason": "Reason",
+    "accept": "Apply",
+    "ignore": "Ignore",
+    "found_issues": "Found {count} issues",
+    "applied_success": "Changes applied",
+    "apply_error": "Text not found, cannot apply automatically",
+    "no_errors_title": "Perfect!",
+    "no_errors_desc": "No grammar or punctuation errors found."
+  },
+  "faqDialog": {
+    "title": "Help & FAQ",
+    "description": "Common questions and tips for the workbench. Click a question to expand the answer.",
+    "items": {
+      "browser-compatibility": {
+        "question": "Which browser is recommended?",
+        "answer": "We recommend using the latest version of Chrome or Edge for the best layout and export experience. Older browsers may cause styling issues or feature failures."
+      },
+      "panel-layout": {
+        "question": "How do I show or hide workspace panels?",
+        "answer": "Click the「Layout」button in the top navigation bar to manage the Settings, Editor, and Preview panels:\n\n• Docked: fixed in the workspace\n• Floating: displayed as a draggable overlay window\n• Hidden: not visible — click the entry again to restore\n\nWhen any panel is hidden, an orange badge appears on the Layout button as a reminder."
+      },
+      "switch-template": {
+        "question": "How do I switch resume templates?",
+        "answer": "Click the template icon button (grid layout icon) on the right side of the top navigation bar. This opens the template picker where you can switch between presets with one click — your content stays intact."
+      },
+      "auto-one-page": {
+        "question": "How do I auto-fit my resume to one page?",
+        "answer": "In the left Settings panel, find the「Mode」section and enable the「Auto Single Page」toggle. The content will be automatically scaled to fit exactly one page — useful when your content is slightly over.\n\nYou can also manually adjust Font Size, Line Height, and Paragraph Spacing for finer control."
+      },
+      "drag-and-drop": {
+        "question": "How do I reorder resume sections by drag and drop?",
+        "answer": "In the「Layout」settings of the left edit panel, hover over the drag handle (six-dot icon) on the left side of a section card. Click and hold, then drag up or down to reorder sections."
+      },
+      "export-methods": {
+        "question": "What's the difference between PDF export and browser print?",
+        "answer": "• Export PDF: Uses server-side high-precision rendering that 100% preserves the layout. Recommended for formal submissions.\n\n• Browser Print: Uses your browser's native print dialog to save as PDF. Useful when the server is busy or you need custom margins.\n\nAdditional formats are also supported: DOCX, PNG image, HTML, and JSON backup."
+      },
+      "export-failure": {
+        "question": "What if the export fails or the layout looks wrong?",
+        "answer": "1. Use the latest version of Google Chrome for best compatibility.\n2. If the issue persists, retry in Incognito Mode to rule out extension interference.\n3. Use the「Print」option in the export menu and choose「Save as PDF」in the print preview as a fallback."
+      },
+      "data-safety": {
+        "question": "Will I lose my data? How do I recover from mistakes?",
+        "answer": "Your data is automatically saved to the browser's local storage in real time — no manual saving needed.\n\n• Version History: Go to File → Version History to view and restore any previous version.\n• AI Snapshot: Create a snapshot before major edits via File → AI Snapshot as a comparison baseline.\n• JSON Backup: Use File → Export JSON to download a full backup you can re-import anytime."
+      }
+    }
+  },
+  "versionHistory": {
+    "title": "Version History",
+    "description": "View and restore previous versions of your resume",
+    "loading": "Loading versions...",
+    "noVersions": "No version records yet",
+    "versionLabel": "v{number}",
+    "latest": "Latest",
+    "synced": "Synced",
+    "local": "Local only",
+    "restore": "Restore this version",
+    "justNow": "Just now",
+    "minutesAgo": "{count} min ago",
+    "hoursAgo": "{count} hr ago",
+    "daysAgo": "{count} days ago",
+    "viewDiff": "View Changes",
+    "hideDiff": "Hide Changes",
+    "noDiff": "No differences from current version",
+    "fields": {
+      "basic": "Basic Info",
+      "education": "Education",
+      "experience": "Experience",
+      "projects": "Projects",
+      "skills": "Skills",
+      "certificates": "Certificates",
+      "customSections": "Custom Sections",
+      "selfEvaluation": "Self Evaluation",
+      "title": "Resume Title",
+      "theme": "Theme Settings",
+      "layout": "Layout Settings"
+    },
+    "restoreConflictTitle": "Confirm Version Restore",
+    "restoreConflictDesc": "Restoring v{version} will overwrite your current resume. The following modules will be affected:",
+    "affectedModules": "{count} modules will change",
+    "cancel": "Cancel",
+    "confirmRestore": "Restore"
+  },
+  "aiSnapshot": {
+    "title": "AI Snapshot",
+    "description": "Generate an AI-optimized snapshot of current version",
+    "creating": "Generating snapshot...",
+    "generating": "Generating AI summary...",
+    "createSuccess": "AI snapshot created successfully",
+    "createFailed": "Failed to create AI snapshot",
+    "configRequired": "Please configure AI model first",
+    "success": "AI snapshot generated successfully",
+    "failed": "Failed to generate AI snapshot",
+    "retry": "Retry",
+    "changes": "Changes",
+    "highlights": "Highlights",
+    "suggestions": "Suggestions"
+  },
+  "shareLink": {
+    "title": "Share Resume",
+    "description": "Create a share link to share your resume with others",
+    "shareCenter": "Share Center",
+    "passwordProtect": "Password Protection",
+    "passwordPlaceholder": "Set access password (optional)",
+    "confirmPasswordPlaceholder": "Confirm password",
+    "passwordMismatch": "Passwords do not match",
+    "expiry": "Expiry",
+    "never": "Never expire",
+    "maxViews": "Max Views",
+    "maxViewsPlaceholder": "Unlimited",
+    "customLimit": "Custom Limit",
+    "allowDownload": "Allow Download",
+    "allowDownloadDesc": "Allow visitors to download resume data",
+    "showWatermark": "Show Watermark",
+    "showWatermarkDesc": "Overlay watermark on shared page to prevent screenshot leaks",
+    "cancel": "Cancel",
+    "create": "Create Link",
+    "creating": "Creating...",
+    "createSuccess": "Share link created successfully",
+    "createFailed": "Failed to create share link",
+    "copied": "Copied to clipboard",
+    "copyFailed": "Copy failed",
+    "copyLink": "Copy Link",
+    "createdTitle": "Share Link Created!",
+    "createdDesc": "Click below to copy the share URL",
+    "passwordProtected": "Password protected",
+    "expiresAt": "Expires at",
+    "viewsMax": "view limit",
+    "watermarkOn": "Watermark on",
+    "done": "Done",
+    "createAnother": "Create Another",
+    "viewLinks": "Existing Links",
+    "hideLinks": "Hide List",
+    "active": "Active",
+    "disabled": "Disabled",
+    "views": "views",
+    "deleteSuccess": "Deleted successfully",
+    "deleteFailed": "Delete failed"
+  },
+  "sharePage": {
+    "loading": "Loading resume...",
+    "passwordRequired": "Password Required",
+    "passwordDesc": "This resume is password protected. Please enter the access password.",
+    "verifyButton": "Verify & View",
+    "wrongPassword": "Incorrect password, please try again",
+    "expired": "This share link has expired",
+    "maxViewsReached": "This share link has reached its maximum view count",
+    "invalidLink": "Share link is invalid or has been revoked",
+    "loadFailed": "Failed to load. Please try again later.",
+    "accessDenied": "Access Denied",
+    "backHome": "Back to Home",
+    "protected": "Protected",
+    "download": "Download",
+    "sharedResume": "Shared Resume",
+    "noContent": "No content available",
+    "poweredBy": "Powered by Resume Factory"
+  },
+  "resumeSync": {
+    "syncing": "Syncing...",
+    "syncSuccess": "Sync successful",
+    "syncFailed": "Sync failed",
+    "lastSync": "Last synced",
+    "pendingChanges": "{count} pending changes",
+    "autoSyncEnabled": "Auto-sync enabled (every 5 min)"
+  },
+  "sync": {
+    "offline": "Offline",
+    "offlineDesc": "No network connection, data saved locally only",
+    "syncError": "Sync error",
+    "pushing": "Pushing",
+    "pulling": "Pulling",
+    "resolving": "Resolving",
+    "completed": "Completed",
+    "syncing": "Syncing",
+    "syncingDesc": "Syncing data to cloud...",
+    "pending": "Pending",
+    "pendingCount": "{count} pending",
+    "synced": "Synced",
+    "syncedDesc": "All data synced to cloud",
+    "lastSync": "Last sync: {time}",
+    "retry": "Retry",
+    "conflictLocalWins": "Local wins",
+    "conflictServerWins": "Server wins",
+    "conflictMerged": "Merged",
+    "conflictResolved": "Conflict resolved",
+    "pullSuccess": "Pulled {count} version updates",
+    "pushSuccess": "Pushed {count} items to cloud",
+    "autoSnapshotCreated": "Auto snapshot created",
+    "queueProcessing": "Queue processing...",
+    "justNow": "Just now",
+    "minutesAgo": "{count} min ago",
+    "hoursAgo": "{count} hr ago"
+  },
+  "deviceSettings": {
+    "title": "Device & Security",
+    "uuidCopied": "Copied to clipboard",
+    "binding": "Binding...",
+    "bindSuccess": "Device bound successfully",
+    "bindFailed": "Binding failed",
+    "settingPassword": "Setting...",
+    "verifying": "Verifying...",
+    "passwordSetSuccess": "Password set successfully",
+    "passwordSetFailed": "Failed to set password",
+    "verifySuccess": "Verification successful",
+    "verifyFailed": "Incorrect password",
+    "passwordMismatch": "Passwords do not match",
+    "protected": "Protected",
+    "bound": "Bound"
+  },
+  "analytics": {
+    "shareLinks": {
+      "title": "Share Link Analytics",
+      "description": "Track your resume share link performance",
+      "refresh": "Refresh",
+      "totalViews": "Total Views",
+      "totalLinks": "Share Links",
+      "loading": "Loading data...",
+      "error": "Failed to load, please check network or service status",
+      "noLinks": "No share links yet",
+      "noLinksHint": "Create share links from the workbench to view them here",
+      "resume": "Resume",
+      "expires": "Expires",
+      "disabled": "Disabled",
+      "unlimited": "Unlimited",
+      "quotaUsage": "Quota used {percent}%",
+      "loadError": "Load failed"
+    },
+    "aiUsage": {
+      "title": "AI Usage Statistics",
+      "description": "AI feature usage over the last 30 days",
+      "noUsage": "No AI usage yet",
+      "noUsageHint": "Use AI features in the workbench to see data here",
+      "totalCalls": "Total Calls",
+      "estimatedTokens": "Est. Tokens",
+      "featureDistribution": "Features",
+      "dailyTokens": "Daily Token Usage",
+      "lastUsed": "Last used",
+      "times": "times",
+      "features": {
+        "polish": "AI Polish",
+        "copilot": "AI Copilot",
+        "jd-tailor": "JD Matching",
+        "diagnose": "Resume Checkup",
+        "cover-letter": "Cover Letter",
+        "bullet-enhance": "Bullet Enhance",
+        "grammar": "Grammar Check"
+      }
+    },
+    "resumeActivity": {
+      "title": "Edit Activity",
+      "description": "Past year resume edit records · Data from local SQLite",
+      "loading": "Loading database...",
+      "noActivity": "No edit records yet",
+      "noActivityHint": "Edit resumes in the workbench to see data here",
+      "resumeCount": "Resumes",
+      "totalVersions": "Total Versions",
+      "activeDays": "Active Days",
+      "versionSaves": "version saves",
+      "noEdits": "no edits",
+      "less": "Less",
+      "more": "More"
+    }
+  },
+  "device": {
+    "uuid": "Device UUID",
+    "uuidCopied": "Copied to clipboard",
+    "bindToDevice": "Bind device to server",
+    "binding": "Binding...",
+    "bindSuccess": "Device bound successfully",
+    "bindFailed": "Binding failed",
+    "setPassword": "Set Secondary Password",
+    "setPasswordDesc": "Secondary password is used for device verification to protect your resume data",
+    "verifyPassword": "Verify Password",
+    "verifyPasswordDesc": "Enter your secondary password to continue",
+    "changePassword": "Change Password",
+    "newPassword": "New Password",
+    "confirmPassword": "Confirm Password",
+    "currentPassword": "Current Password",
+    "passwordPlaceholder": "6-32 chars, letters and numbers",
+    "confirmPasswordPlaceholder": "Enter password again",
+    "settingPassword": "Setting...",
+    "setPasswordBtn": "Set Password",
+    "verifying": "Verifying...",
+    "verify": "Verify",
+    "saving": "Saving...",
+    "saveNewPassword": "Save New Password",
+    "back": "Back",
+    "passwordSetSuccess": "Password set successfully",
+    "passwordSetFailed": "Failed to set password",
+    "verifySuccess": "Verification successful",
+    "verifyFailed": "Incorrect password",
+    "passwordMismatch": "Passwords do not match",
+    "protected": "Protected",
+    "bound": "Bound",
+    "loading": "Loading...",
+    "weak": "Weak",
+    "medium": "Medium",
+    "strong": "Strong",
+    "generalShortcuts": "General",
+    "aiShortcuts": "AI",
+    "panelShortcuts": "Panel",
+    "shortcutHint": "Click to record, press Escape to cancel",
+    "resetAll": "Reset All",
+    "resetSuccess": "Shortcuts reset successfully",
+    "systemConflict": "System hotkey conflict",
+    "hotkeyConflict": "Conflicts with {label}"
+  }
+}

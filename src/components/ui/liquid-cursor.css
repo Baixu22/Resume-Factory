@@ -1,0 +1,60 @@
+/* ========================================
+   LiquidThresholdCursor — 黏连光标效果
+   
+   默认状态：一个很小的跟随鼠标的光标点
+   悬停到 [data-liquid-hover] 元素上：
+   1. 光标放大并吸附到元素上
+   2. 移动时有黏连拉伸效果
+   3. 离开时弹性回弹
+   ======================================== */
+
+.liquid-cursor-ball {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: #000;
+  transform: translate(-50%, -50%);
+  transform-origin: center;
+  pointer-events: none;
+  z-index: 9999;
+  opacity: 0;
+  will-change: transform, width, height, opacity;
+  mix-blend-mode: difference;
+}
+
+/* ---- Host element (button with data-liquid-hover) ---- */
+[data-liquid-hover] {
+  position: relative;
+  isolation: isolate;
+  will-change: transform;
+}
+
+[data-liquid-hover] svg,
+[data-liquid-hover] [data-liquid-icon] {
+  position: relative;
+  z-index: 3;
+  pointer-events: none;
+  will-change: transform, color;
+  transition: color 0.18s ease;
+}
+
+/* mix-blend-mode: difference on the ball naturally inverts icon color — no manual override needed */
+
+/* ---- Hover bounds: extended hit area ---- */
+[data-liquid-hover-bounds] {
+  position: absolute;
+  inset: -14px;
+  z-index: 4;
+}
+
+/* ==========================================
+   Reduced Motion
+   ========================================== */
+@media (prefers-reduced-motion: reduce) {
+  .liquid-cursor-ball {
+    display: none;
+  }
+}

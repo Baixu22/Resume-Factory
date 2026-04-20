@@ -1,0 +1,110 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    @keyframes skill-fill-1 {
+      0%, 15% { width: 0; }
+      70% { width: 150px; }
+      100% { width: 150px; }
+    }
+    @keyframes skill-fill-2 {
+      0%, 20% { width: 0; }
+      75% { width: 130px; }
+      100% { width: 130px; }
+    }
+    @keyframes skill-fill-3 {
+      0%, 25% { width: 0; }
+      80% { width: 160px; }
+      100% { width: 160px; }
+    }
+    @keyframes skill-fill-4 {
+      0%, 30% { width: 0; }
+      85% { width: 110px; }
+      100% { width: 110px; }
+    }
+    @keyframes label-fade {
+      0%, 10% { opacity: 0; }
+      25% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+    @keyframes percent-pop {
+      0%, 40% { opacity: 0; }
+      60% { opacity: 1; }
+      100% { opacity: 1; }
+    }
+    @keyframes badge-scale {
+      0% { transform: scaleX(0); }
+      100% { transform: scaleX(1); }
+    }
+    .skill-1 { animation: skill-fill-1 5s infinite ease-out; }
+    .skill-2 { animation: skill-fill-2 5s infinite ease-out; }
+    .skill-3 { animation: skill-fill-3 5s infinite ease-out; }
+    .skill-4 { animation: skill-fill-4 5s infinite ease-out; }
+    .label-anim { animation: label-fade 5s infinite ease-out forwards; }
+    .percent-anim { animation: percent-pop 5s infinite ease-out forwards; }
+    .badge-anim { animation: badge-scale 5s infinite ease-out; transform-origin: left center; }
+  </style>
+
+  <!-- Background Card -->
+  <rect x="60" y="35" width="280" height="230" rx="12" fill="#F9F9F7" stroke="#E6E6E3" stroke-width="2"/>
+
+  <!-- Header Section -->
+  <text x="80" y="65" font-family="sans-serif" font-size="14" font-weight="600" fill="#1B1B18">Skills</text>
+  
+  <!-- Category Badge -->
+  <g transform="translate(180, 52)">
+    <rect x="0" y="0" width="90" height="20" rx="10" fill="#1B1B18" fill-opacity="0.08" class="badge-anim"/>
+    <text x="45" y="14" text-anchor="middle" font-family="sans-serif" font-size="10" fill="#1B1B18">Frontend</text>
+  </g>
+
+  <!-- Skills Container -->
+  <g transform="translate(80, 95)">
+    
+    <!-- Skill 1: React -->
+    <g class="label-anim">
+      <text x="0" y="10" font-family="sans-serif" font-size="12" font-weight="500" fill="#1B1B18">React</text>
+      <text x="155" y="10" font-family="sans-serif" font-size="11" font-weight="600" fill="#1B1B18" class="percent-anim">92%</text>
+    </g>
+    <g transform="translate(0, 16)">
+      <rect x="0" y="0" width="185" height="8" rx="4" fill="#E6E6E3"/>
+      <rect x="0" y="0" height="8" rx="4" fill="#1B1B18" class="skill-1"/>
+    </g>
+
+    <!-- Skill 2: TypeScript -->
+    <g transform="translate(0, 45)" class="label-anim" style="animation-delay: 0.1s">
+      <text x="0" y="10" font-family="sans-serif" font-size="12" font-weight="500" fill="#1B1B18">TypeScript</text>
+      <text x="155" y="10" font-family="sans-serif" font-size="11" font-weight="600" fill="#1B1B18" class="percent-anim" style="animation-delay: 0.15s">88%</text>
+    </g>
+    <g transform="translate(0, 61)">
+      <rect x="0" y="0" width="185" height="8" rx="4" fill="#E6E6E3"/>
+      <rect x="0" y="0" height="8" rx="4" fill="#1B1B18" fill-opacity="0.85" class="skill-2"/>
+    </g>
+
+    <!-- Skill 3: Node.js -->
+    <g transform="translate(0, 90)" class="label-anim" style="animation-delay: 0.2s">
+      <text x="0" y="10" font-family="sans-serif" font-size="12" font-weight="500" fill="#1B1B18">Node.js</text>
+      <text x="155" y="10" font-family="sans-serif" font-size="11" font-weight="600" fill="#22C55E" class="percent-anim" style="animation-delay: 0.3s">95%</text>
+    </g>
+    <g transform="translate(0, 106)">
+      <rect x="0" y="0" width="185" height="8" rx="4" fill="#E6E6E3"/>
+      <rect x="0" y="0" height="8" rx="4" fill="#22C55E" class="skill-3"/>
+    </g>
+
+    <!-- Skill 4: UI/UX -->
+    <g transform="translate(0, 135)" class="label-anim" style="animation-delay: 0.3s">
+      <text x="0" y="10" font-family="sans-serif" font-size="12" font-weight="500" fill="#1B1B18">UI/UX Design</text>
+      <text x="155" y="10" font-family="sans-serif" font-size="11" font-weight="600" fill="#1B1B18" class="percent-anim" style="animation-delay: 0.45s">75%</text>
+    </g>
+    <g transform="translate(0, 151)">
+      <rect x="0" y="0" width="185" height="8" rx="4" fill="#E6E6E3"/>
+      <rect x="0" y="0" height="8" rx="4" fill="#1B1B18" fill-opacity="0.5" class="skill-4"/>
+    </g>
+
+  </g>
+
+  <!-- Decorative dots -->
+  <g transform="translate(295, 235)" opacity="0.3">
+    <circle cx="0" cy="0" r="3" fill="#22C55E"/>
+    <circle cx="12" cy="0" r="2" fill="#1B1B18"/>
+    <circle cx="21" cy="0" r="2.5" fill="#1B1B18" fill-opacity="0.5"/>
+  </g>
+
+</svg>
